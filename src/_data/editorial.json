@@ -1,0 +1,12 @@
+{
+  "intro": "Lịch Sử Nội Thất (lichsunoithat.github.io) là chuyên trang lưu trữ kiến thức về nguồn gốc, cấu tạo lý – hóa và sự tiến hóa của vật liệu nội thất qua các thời kỳ. Mọi bài viết đều được biên soạn theo hướng kỹ thuật trung lập, kết nối từ lịch sử các phong cách thiết kế đến thực tiễn gia công tại xưởng và công trình đương đại.",
+  "about": "Lịch Sử Nội Thất là thư viện kiến thức mở chuyên sâu về vật liệu nội thất, lịch sử phong cách thiết kế và di sản các thương hiệu chế tác. Hoạt động trên nền tảng tĩnh GitHub Pages, trang hướng đến mục tiêu trở thành tài liệu tham khảo nhanh, khách quan và có tính hệ thống cho kiến trúc sư, nhà thiết kế nội thất, kỹ sư QS và người nghiên cứu nghề.",
+  "policy": [
+    "Trung lập & Dựa trên thông số đo lường: Không xếp hạng cảm tính hay thiên vị thương mại. Mọi phân tích đều đặt trên các chỉ số cụ thể như tỷ trọng, độ dày lớp phủ, độ trương nở, bán kính uốn cong, chuẩn chống cháy và mức phát thải.",
+    "Kết nối Lịch sử với Thực tiễn thi công: Giải thích nguồn gốc phát minh của vật liệu để người đọc hiểu rõ bản chất cấu tạo, từ đó chọn đúng giải pháp cho từng hạng mục công trình.",
+    "Minh bạch cập nhật: Mọi trang nội dung đều hiển thị ngày cập nhật (dateModified) và lưu trữ lịch sử chỉnh sửa công khai trên hệ thống GitHub để bảo đảm tính nhất quán dữ liệu.",
+    "Đối chiếu tài liệu gốc: Tra cứu trực tiếp từ Technical Data Sheet (TDS) của nhà sản xuất và các bộ tiêu chuẩn quốc tế/Việt Nam (TCVN, EN, ASTM, JIS, BCA, Global GreenTag).",
+    "Quan sát & Đối chiếu mẫu vật thực tế: Kiểm tra kết cấu mặt cắt, lớp keo liên kết, độ hoàn thiện bề mặt và giới hạn gia công thực tế tại xưởng.",
+    "Chuẩn hóa thuật ngữ & Rà soát định kỳ: Loại bỏ các khái niệm gây hiểu nhầm giữa các hệ vật liệu và cập nhật lại khi có phiên bản vật liệu mới."
+  ]
+}

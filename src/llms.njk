@@ -1,0 +1,11 @@
+---
+permalink: /llms.txt
+---
+# Lịch Sử Nội Thất
+> Thư viện tiếng Việt về lịch sử thiết kế, cấu tạo vật liệu và kỹ thuật chế tác. Mỗi bài nêu nguồn tham khảo, ngày cập nhật và phạm vi của bảng tra.
+## Chuyên mục
+{% for key,name in site.nav %}- [{{name}}]({{site.base}}/{{key}}/)
+{% endfor %}
+## Chuyên khảo và nguồn tham chiếu
+{% for a in articles %}- [{{a.title}}]({{site.base}}/{{a.section}}/{{a.slug}}/). Nguồn: {% for s in a.sources %}[{{s[0]}}]({{s[1]}}) {% endfor %}
+{% endfor %}

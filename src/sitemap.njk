@@ -1,0 +1,6 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{{site.base}}/</loc></url>{% for key,name in site.nav %}<url><loc>{{site.base}}/{{key}}/</loc></url>{% endfor %}{% for a in articles %}<url><loc>{{site.base}}/{{a.section}}/{{a.slug}}/</loc><lastmod>{{site.date}}</lastmod></url>{% endfor %}<url><loc>{{site.base}}/tra-cuu/</loc></url></urlset>
