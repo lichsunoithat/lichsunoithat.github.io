@@ -172,6 +172,8 @@ jobs:
             }
           ]
           EDITORIAL_EOF
+      - name: Revise templates and images
+        run: |
           cat > src/article.njk <<'EDITORIAL_EOF'
           ---
           layout: base.njk
