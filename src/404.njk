@@ -1,0 +1,36 @@
+---
+layout: base.njk
+title: Không tìm thấy trang (404)
+description: Trang bạn đang tìm không tồn tại hoặc đã được di chuyển. Hãy tìm kiếm hoặc khám phá các chuyên mục tại Lịch Sử Nội Thất.
+permalink: /404.html
+robots: noindex, follow
+eleventyExcludeFromCollections: true
+---
+{% from "post-card.njk" import postCard %}
+<section class="paper wide" data-pagefind-ignore="all">
+  <p class="kicker">Lỗi 404 · Không tìm thấy trang</p>
+  <h1>Trang bạn tìm hiện không tồn tại</h1>
+  <p class="intro">Đường dẫn có thể đã thay đổi, nội dung đã được gộp vào chuyên đề khác hoặc địa chỉ bị nhập nhầm.</p>
+  <p><a class="cta" href="/">Về trang chủ</a></p>
+
+  <h2>Tìm nhanh trong thư viện</h2>
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+  <div id="search"></div>
+  <noscript><p>Bật JavaScript để tìm kiếm trực tiếp hoặc mở <a href="/tra-cuu/">trang tra cứu</a>.</p></noscript>
+  <script src="/pagefind/pagefind-ui.js"></script>
+  <script>new PagefindUI({element:"#search",showImages:false,translations:{placeholder:"Nhập tên vật liệu, phong cách hoặc thuật ngữ…",clear_search:"Xóa",zero_results:"Không tìm thấy kết quả cho [SEARCH_TERM]",many_results:"[COUNT] kết quả cho [SEARCH_TERM]",one_result:"1 kết quả cho [SEARCH_TERM]",searching:"Đang tìm…",load_more:"Xem thêm"}})</script>
+
+  <h2>Khám phá theo chuyên mục</h2>
+  <ul class="material-categories">
+    {% for key, name in site.nav %}
+      <li><a href="/{{ key }}/">{{ name | escape }}</a></li>
+    {% endfor %}
+  </ul>
+
+  {% if articles.length %}
+    <h2>Bài viết mới nhất</h2>
+    <div class="post-card-grid">
+      {% for post in articles.slice(0, 4) %}{{ postCard(post, site.nav[post.categories[0]]) }}{% endfor %}
+    </div>
+  {% endif %}
+</section>
