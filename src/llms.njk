@@ -7,5 +7,5 @@ permalink: /llms.txt
 {% for key,name in site.nav %}- [{{name}}]({{site.base}}/{{key}}/)
 {% endfor %}
 ## Chuyên khảo và nguồn tham chiếu
-{% for a in articles %}- [{{a.title}}]({{site.base}}/{{a.section}}/{{a.slug}}/). Nguồn: {% for s in a.sources %}[{{s[0]}}]({{s[1]}}) {% endfor %}
+{% for a in articles %}- [{{a.title}}]({{site.base}}/{{a.section}}/{{a.slug}}/). Nguồn: {% for s in a.sources %}[{{s.label}}]({{s.url}}) {% endfor %}
 {% endfor %}

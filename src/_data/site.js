@@ -1,6 +1,6 @@
 module.exports = {
   base:"https://lichsunoithat.github.io", name:"Lịch Sử Nội Thất", date:"2026-12-03",
-  nav:{"chat-lieu":"Chất liệu","giai-thich":"Giải thích","phong-cach":"Phong cách","thuong-hieu":"Thương hiệu","ve-chung-toi":"Ban biên tập"},
+  nav: Object.fromEntries([...require('../../lib/content.cjs').categories().map(c => [c.slug,c.title]), ['ve-chung-toi','Ban biên tập']]),
   styles:[
     ["Art Deco","Vân nu soi gương tạo một trục thị giác cho mặt tủ. Nẹp kim loại hoặc đường ghép hình học có thể tiếp tục trục ấy sang hai cánh bên.","veneer-nu"],
     ["Bauhaus & Modernism","Thép ống và các cấu kiện lặp lại cho thấy mối quan tâm đến sản xuất công nghiệp. Bề mặt HPL là một hướng đối chiếu cho thiết kế công năng ngày nay.","lich-su-laminate-hpl"],

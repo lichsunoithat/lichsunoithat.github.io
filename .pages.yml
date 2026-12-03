@@ -1,0 +1,47 @@
+media:
+  - name: pictures
+    label: Thư viện ảnh
+    input: src/assets/images
+    output: /assets/images
+    extensions: [jpg, jpeg, png, webp, avif, gif]
+content:
+  - name: categories
+    label: Danh mục
+    type: collection
+    path: content/categories
+    filename: '{fields.slug}.json'
+    format: json
+    view: {primary: title, fields: [title, slug, order]}
+    fields:
+      - {name: title, label: Tên danh mục, type: string, required: true}
+      - {name: slug, label: Đường dẫn, type: string, required: true, description: Dùng chữ thường không dấu và dấu gạch ngang. Giữ slug khi đổi tên danh mục đã có bài.}
+      - {name: order, label: Thứ tự, type: number}
+  - name: articles
+    label: Bài viết
+    type: collection
+    path: content/articles
+    filename: '{fields.slug}.json'
+    format: json
+    view: {primary: title, fields: [title, section, modified]}
+    fields:
+      - {name: title, label: Tiêu đề, type: string, required: true}
+      - {name: slug, label: Đường dẫn bài, type: string, required: true}
+      - name: section
+        label: Danh mục
+        type: reference
+        required: true
+        options: {collection: categories, value: '{fields.slug}', label: '{fields.title}'}
+      - {name: intro, label: Tóm tắt, type: text, required: true}
+      - {name: modified, label: Ngày cập nhật, type: date, required: true}
+      - {name: cover, label: Ảnh bìa, type: image}
+      - {name: alt, label: Mô tả ảnh bìa, type: string}
+      - {name: body, label: Nội dung, type: rich-text, required: true}
+      - name: sources
+        label: Nguồn tham khảo
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Tên nguồn, type: string, required: true}
+          - {name: url, label: URL, type: string, required: true}
+      - {name: dataset, label: Tên bảng dữ liệu, type: string}
+      - {name: order, label: Thứ tự hiển thị, type: number}
