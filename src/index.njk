@@ -11,15 +11,32 @@ description: Chuyên trang giải phẫu chất liệu, lịch sử ra đời v�
 </section>
 <section class="block" aria-labelledby="popular-heading">
   <h2 id="popular-heading">Bài viết nhiều lượt xem nhất</h2>
+  {% if viewEndpoint %}
+    <p id="popular-status" role="status">Đang tải lượt xem…</p>
+    <div class="post-card-grid" data-popular data-endpoint="{{ viewEndpoint | escape }}"></div>
+    <template id="popular-candidates">
+      {% for post in articles %}
+        <div data-view-slug="{{ post.slug }}">{{ postCard(post, site.nav[post.categories[0]]) }}</div>
+      {% endfor %}
+    </template>
+    <script type="module" src="/assets/article-views.js"></script>
+  {% else %}
   {% set popular = articles | mostViewed %}
   {% if popular.length %}
   <div class="post-card-grid">{% for post in popular %}{{ postCard(post, site.nav[post.categories[0]]) }}{% endfor %}</div>
   {% else %}<p>Chưa có số liệu lượt xem để xếp hạng.</p>{% endif %}
+  {% endif %}
 </section>
 {% for key, name in site.nav %}
   {% if key != "ve-chung-toi" %}
     <section class="block" aria-labelledby="topic-{{ key }}">
       <h2 id="topic-{{ key }}">{{ name | escape }}</h2>
+      {% set topicPosts = articles | topicArticles(key) %}
+      {% if topicPosts.length %}
+        <div class="post-card-grid">
+          {% for post in topicPosts %}{{ postCard(post, "") }}{% endfor %}
+        </div>
+      {% endif %}
       <a class="cta" href="/{{ key }}/" aria-label="Xem thêm về {{ name | escape }}">Xem thêm</a>
     </section>
   {% endif %}

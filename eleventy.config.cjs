@@ -16,6 +16,9 @@ module.exports = function(config) {
     return renderImage(tokens, index, options, env, renderer);
   };
   config.addWatchTarget('content');
+  config.addGlobalData('viewEndpoint', () => process.env.VIEW_ENDPOINT || '');
+  config.addFilter('topicArticles', (articles, slug) => articles
+    .filter((article) => article.categories.includes(slug)).slice(0, 4));
   config.addFilter('articleExcerpt', (body) => {
     const tokens = markdown.parse(body || '', {});
     const firstParagraph = tokens.findIndex((token) => token.type === 'paragraph_open');

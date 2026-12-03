@@ -9,6 +9,10 @@ permalink: "/{{article.section}}/{{article.slug}}/index.html"
 {% from "post-card.njk" import postCard %}
 <div class="post-layout"><article class="paper">
 <div class="tags">{% for category in article.categories %}<a class="kicker" href="/{{category}}/">{{site.nav[category] | escape}}</a>{% endfor %}</div><h1>{{article.title | escape}}</h1><div class="byline">Ban Biên tập Lịch Sử Nội Thất · Cập nhật <time datetime="{{article.modified | escape}}">{{article.modified | escape}}</time></div>
+{% if viewEndpoint %}
+<p class="byline" data-pagefind-ignore="all" data-article-views="{{ article.slug }}" data-endpoint="{{ viewEndpoint | escape }}" hidden><span></span> lượt xem</p>
+<script type="module" src="/assets/article-views.js"></script>
+{% endif %}
 {% if article.cover %}<figure><img src="{{article.cover | escape}}" alt="{{article.cover | imageAlt(article.alt) | escape}}"></figure>{% endif %}
 {{article.body | markdown | safe}}
 {% if article.sources and article.sources.length %}<h2>Nguồn tư liệu đối chiếu</h2><ul>{% for source in article.sources %}<li><a href="{{source.url | escape}}" rel="nofollow">{{source.label | escape}}</a></li>{% endfor %}</ul>{% endif %}
