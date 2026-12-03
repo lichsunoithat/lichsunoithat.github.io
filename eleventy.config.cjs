@@ -1,5 +1,20 @@
 module.exports = function(config) {
   const markdown = require('markdown-it')({html:false});
+  const fs = require('node:fs');
+  const imageAltPath = require('node:path').join(__dirname, 'src/_data/imageAlt.json');
+  let imageAlternatives;
+  config.on('eleventy.before', () => {
+    const {images} = JSON.parse(fs.readFileSync(imageAltPath, 'utf8'));
+    imageAlternatives = new Map((images || []).map(({image, alt}) => [image, alt || '']));
+  });
+  config.addFilter('imageAlt', (url, fallback) => imageAlternatives.get(url) ?? fallback ?? '');
+  const renderImage = markdown.renderer.rules.image;
+  markdown.renderer.rules.image = (tokens, index, options, env, renderer) => {
+    const token = tokens[index];
+    const alt = imageAlternatives.get(token.attrGet('src'));
+    if (alt !== undefined) token.children = [{type:'text', content:alt}];
+    return renderImage(tokens, index, options, env, renderer);
+  };
   config.addWatchTarget('content');
   config.addFilter('articleExcerpt', (body) => {
     const tokens = markdown.parse(body || '', {});
