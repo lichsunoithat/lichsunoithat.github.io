@@ -3,7 +3,7 @@ module.exports = {
   nav: Object.fromEntries([...require('../../lib/content.cjs').categories().map(c => [c.slug,c.title]), ['ve-chung-toi','Ban biên tập']]),
   styles:[
     ["Art Deco","Vân nu soi gương tạo một trục thị giác cho mặt tủ. Nẹp kim loại hoặc đường ghép hình học có thể tiếp tục trục ấy sang hai cánh bên.","veneer-nu"],
-    ["Bauhaus & Modernism","Thép ống và các cấu kiện lặp lại cho thấy mối quan tâm đến sản xuất công nghiệp. Bề mặt HPL là một hướng đối chiếu cho thiết kế công năng ngày nay.","lich-su-laminate-hpl"],
+    ["Bauhaus & Modernism","Thép ống và các cấu kiện lặp lại cho thấy mối quan tâm đến sản xuất công nghiệp. Bề mặt HPL là một hướng đối chiếu cho thiết kế công năng ngày nay.","tam-laminate-hpl"],
     ["Minimalism","Trên một hệ tủ phẳng, khe cánh và mối nối trở thành đường nét chính. Khổ tấm quyết định vị trí những đường chia nhìn thấy.","compact-hpl"],
     ["Contemporary Luxury","Một mảng veneer ghép hình có thể tạo điểm nhìn duy nhất cho căn phòng. Tỷ lệ từng lá gỗ quan trọng hơn mật độ chi tiết trang trí.","marquetry"],
     ["Indochine","Trong cách diễn giải đương đại, nhịp nan, khung và cánh gỗ tối màu tạo chiều sâu cho mặt đứng. Hướng vân giúp phân biệt khung với phần pano.","phong-cach-indochine"],
