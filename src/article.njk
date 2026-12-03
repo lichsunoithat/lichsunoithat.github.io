@@ -21,7 +21,7 @@ permalink: "/{{article.section}}/{{article.slug}}/index.html"
 {% for group in articles | sidebarGroups(article) %}
 {% if group.posts.length %}
 <section><h2>{{group.title}}</h2><ul>
-{% for post in group.posts %}<li>{{ postCard(post, "", true) }}</li>{% endfor %}
+{% for post in group.posts %}<li>{{ postCard(post, "", true, false) }}</li>{% endfor %}
 </ul></section>
 {% endif %}{% endfor %}
 </aside></div><script type="application/ld+json">{{article | articleSchema(site,page.url) | safe}}</script>
