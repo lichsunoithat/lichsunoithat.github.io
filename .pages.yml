@@ -46,3 +46,4 @@ content:
           - {name: label, label: Tên nguồn, type: string, required: true}
           - {name: url, label: URL, type: string, required: true}
       - {name: dataset, label: Tên bảng dữ liệu, type: string}
+      - {name: views, label: Lượt xem đã ghi nhận, type: number, description: Nhập số nguyên từ báo cáo lượt xem thực tế.}

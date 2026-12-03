@@ -6,6 +6,7 @@ pagination:
   alias: article
 permalink: "/{{article.section}}/{{article.slug}}/index.html"
 ---
+{% from "post-card.njk" import postCard %}
 <div class="post-layout"><article class="paper">
 <div class="tags">{% for category in article.categories %}<a class="kicker" href="/{{category}}/">{{site.nav[category] | escape}}</a>{% endfor %}</div><h1>{{article.title | escape}}</h1><div class="byline">Ban Biên tập Lịch Sử Nội Thất · Cập nhật <time datetime="{{article.modified | escape}}">{{article.modified | escape}}</time></div>
 {% if article.cover %}<figure><img src="{{article.cover | escape}}" alt="{{article.alt | escape}}"></figure>{% endif %}
@@ -16,7 +17,7 @@ permalink: "/{{article.section}}/{{article.slug}}/index.html"
 {% for group in articles | sidebarGroups(article) %}
 {% if group.posts.length %}
 <section><h2>{{group.title}}</h2><ul>
-{% for post in group.posts %}<li><a href="/{{post.section}}/{{post.slug}}/">{{post.title | escape}}</a></li>{% endfor %}
+{% for post in group.posts %}<li>{{ postCard(post, "", true) }}</li>{% endfor %}
 </ul></section>
 {% endif %}{% endfor %}
 </aside></div><script type="application/ld+json">{{article | articleSchema(site,page.url) | safe}}</script>

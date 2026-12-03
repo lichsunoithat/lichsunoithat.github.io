@@ -1,6 +1,23 @@
 module.exports = function(config) {
   const markdown = require('markdown-it')({html:false});
   config.addWatchTarget('content');
+  config.addFilter('articleExcerpt', (body) => {
+    const tokens = markdown.parse(body || '', {});
+    const firstParagraph = tokens.findIndex((token) => token.type === 'paragraph_open');
+    if (firstParagraph === -1) return '';
+    const text = tokens[firstParagraph + 1].children
+      .filter((token) => ['text', 'code_inline', 'softbreak', 'hardbreak'].includes(token.type))
+      .map((token) => token.type.endsWith('break') ? ' ' : token.content)
+      .join('').trim();
+    if (!text) return '';
+    const words = text.split(/\s+/);
+    return words.length > 25 ? words.slice(0, 25).join(' ') + '…' : text;
+  });
+  config.addFilter('mostViewed', (articles) => articles
+    .filter((article) => Number.isSafeInteger(article.views) && article.views > 0)
+    .sort((a, b) => b.views - a.views)
+    .slice(0, 4));
+
   config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/files/playfair-display-*-400-normal.woff2":"assets/fonts"});
   config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/LICENSE":"assets/fonts/playfair-display-LICENSE"});
   config.addFilter('sidebarGroups', (articles, current) => {
