@@ -1,0 +1,113 @@
+name: Apply post card update
+on:
+  push:
+    paths: ['.github/workflows/post-card-update.yml']
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          set -eo pipefail
+          base64 -d <<'PATCH' | gzip -dc | git apply
+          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
+          GNoVA8h8uP4/qgir7ME/AAA=
+          PATCH
+          npm ci
+          npm run build
+          git add .pages.yml eleventy.config.cjs src
+          git -c user.name="Lịch Sử Nội Thất" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Use shared article cards and add homepage material and article sections"
+          git push origin HEAD:main
