@@ -1,6 +1,6 @@
 {% macro postCard(post, caption, compact = false, showImage = true) %}
 <a class="post-card{% if compact %} post-card--compact{% endif %}{% if showImage and post.cover %} post-card--illustrated{% endif %}" href="/{{ post.section }}/{{ post.slug }}/">
-  {% if showImage and post.cover %}<img src="{{ post.cover | escape }}" alt="{{ post.cover | imageAlt(post.alt) | escape }}" loading="lazy" decoding="async">{% endif %}
+  {% if showImage and post.cover %}<span class="post-card__thumb"><img src="{{ post.cover | escape }}" alt="{{ post.cover | imageAlt(post.alt) | escape }}" loading="lazy" decoding="async"></span>{% endif %}
   <div class="post-card__text">
     {% if caption %}<small>{{ caption | escape }}</small>{% endif %}
     <h3>{{ post.title | escape }}</h3>

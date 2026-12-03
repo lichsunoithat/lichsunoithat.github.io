@@ -54,3 +54,33 @@ header.is-menu-open .menu-toggle .icon-close{display:block}
   header.is-search-open .search-form{display:flex}
   .search-input{flex:1;width:auto}
 }
+html{scroll-behavior:smooth}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.hero>div,.hero figure,.paper,.block{animation:fadeUp .45s cubic-bezier(.22,1,.36,1) both}
+.hero figure{animation-delay:.08s}
+a,.cta,.menu-toggle,.search-toggle,.search-submit,.material-categories a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s cubic-bezier(.22,1,.36,1)}
+.brand .mark{transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.brand:hover .mark{transform:rotate(35deg)}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .24s cubic-bezier(.22,1,.36,1)}
+nav a:hover::after,nav a[aria-current]::after{transform:scaleX(1)}
+nav a[aria-current]{text-decoration:none}
+.cta:hover{transform:translateY(-1px)}
+.cta:active{transform:translateY(0)}
+.material-categories a:hover{transform:translateY(-1px)}
+.post-card{transition:border-color .25s ease,transform .25s cubic-bezier(.22,1,.36,1)}
+.post-card:hover{border-top-color:#354e59;transform:translateY(-2px)}
+.post-card__thumb{display:block;overflow:hidden}
+.post-card__thumb img{transition:transform .42s cubic-bezier(.22,1,.36,1)}
+.post-card:hover .post-card__thumb img{transform:scale(1.04)}
+@media(max-width:850px){
+  nav a::after{display:none}
+  nav a[aria-current]{text-decoration:underline}
+  header.is-menu-open nav,header.is-search-open .search-form{animation:slideDown .22s ease both}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero>div,.hero figure,.paper,.block,header.is-menu-open nav,header.is-search-open .search-form{animation:none}
+  *{transition-duration:.001ms !important}
+}
