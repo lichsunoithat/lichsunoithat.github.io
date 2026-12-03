@@ -37,7 +37,15 @@ content:
       - {name: modified, label: Ngày cập nhật, type: date, required: true}
       - {name: cover, label: Ảnh bìa, type: image}
       - {name: alt, label: Văn bản thay thế ảnh bìa (alt), type: string}
-      - {name: body, label: Soạn thảo bài viết, type: rich-text, required: true}
+      - name: body
+        label: Soạn thảo bài viết
+        type: rich-text
+        required: true
+        description: Trong Editor, chọn đoạn chữ để định dạng hoặc gõ / để chèn bảng và ảnh.
+        options:
+          format: markdown
+          media: pictures
+          switcher: true
       - name: sources
         label: Nguồn tham khảo
         type: object
