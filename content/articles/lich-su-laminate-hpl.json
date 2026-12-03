@@ -2,15 +2,18 @@
   "title": "Một thế kỷ laminate HPL",
   "slug": "lich-su-laminate-hpl",
   "section": "chat-lieu",
-  "intro": "Trước khi có mặt trên quầy bếp, vật liệu gắn với tên Formica từng phục vụ ngành điện. Bước chuyển sang bề mặt trang trí cho thấy một thay đổi nhỏ trong cấu tạo lớp mặt có thể mở ra cả một cách sử dụng vật liệu mới.",
   "body": "## Từ vật liệu cách điện đến mặt bàn\n\nNăm 1913 đánh dấu khởi đầu của Formica với vật liệu cách điện thay mica. Đến năm 1927, hãng giới thiệu laminate trang trí. Tách phần tạo hình ảnh khỏi các lớp giấy chịu lực bên dưới cho phép một kết cấu tấm mang nhiều màu sắc và họa tiết.\n\nTrong HPL, các lớp giấy kraft tẩm nhựa được ép dưới nhiệt độ và áp suất cao. Giấy trang trí tạo màu hoặc hình vân. Một số cấu hình có lớp phủ trong trên bề mặt. Khi dùng HPL mỏng làm cánh tủ, chất lượng của nền và đường dán cũng ảnh hưởng đến chi tiết hoàn thiện.\n\n### Đọc cấu tạo từ mặt xuống lõi\n\n| Hạng mục | Thông tin đối chiếu |\n| --- | --- |\n| Lớp phủ bề mặt | Có thể có tùy cấu hình và thiết kế |\n| Giấy trang trí | Mang màu, hình in hoặc vân |\n| Giấy kraft tẩm nhựa phenolic | Tạo thân tấm sau khi ép |\n\n## Ghi chú hiện trường & lỗi gia công\n\nĐể uốn cạnh, cần xác định đúng cấp post-forming và tra bán kính uốn của mã cụ thể. Một mẫu dày 0,7 mm chưa đủ thông tin để chọn bán kính. Với yêu cầu BCA Group 1, cần kiểm tra báo cáo của đúng sản phẩm, nền và phương thức lắp đặt.",
   "modified": "2026-12-03",
-  "order": 2,
   "sources": [
     {
       "label": "Lịch sử Formica",
       "url": "https://www.formica.com/en-us/articles/inspiration/2016/history-of-the-formica-brand"
     }
   ],
-  "dataset": "Đọc cấu tạo từ mặt xuống lõi"
+  "dataset": "Đọc cấu tạo từ mặt xuống lõi",
+  "categories": [
+    "chat-lieu"
+  ],
+  "description": "Trước khi có mặt trên quầy bếp, vật liệu gắn với tên Formica từng phục vụ ngành điện. Bước chuyển sang bề mặt trang trí cho thấy một thay đổi nhỏ trong cấu tạo lớp mặt có thể mở ra cả một cách sử dụng vật liệu mới.",
+  "published": "2026-12-03"
 }

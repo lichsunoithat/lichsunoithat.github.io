@@ -1,14 +1,23 @@
 module.exports = function(config) {
   const markdown = require('markdown-it')({html:false});
   config.addWatchTarget('content');
+  config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/files/playfair-display-*-400-normal.woff2":"assets/fonts"});
+  config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/LICENSE":"assets/fonts/playfair-display-LICENSE"});
+  config.addFilter('sidebarGroups', (articles, current) => {
+    const others = articles.filter(article => article.slug !== current.slug);
+    return [
+      {title:'Bài viết cùng chủ đề', posts:others.filter(article => article.categories.some(category => current.categories.includes(category))).slice(0,4)},
+      {title:'Bài viết mới nhất', posts:others.slice(0,4)}
+    ];
+  });
   config.addFilter('markdown', text => markdown.render(text || ''));
   config.addFilter('articleSchema', (a, site, url) => {
     const link = site.base + url;
     const author = {'@type':'Organization',name:'Ban Biên tập Lịch Sử Nội Thất',url:site.base+'/ve-chung-toi/'};
-    const graph = [{'@type':'TechArticle', headline:a.title, author, dateModified:a.modified, url:link, inLanguage:'vi'}];
+    const graph = [{'@type':'TechArticle', headline:a.title, author, dateModified:a.modified, datePublished:a.published, url:link, inLanguage:'vi'}];
     if (a.dataset) graph.push({'@type':'Dataset',name:a.dataset,description:a.dataset,creator:author,url:link});
     graph.push({'@type':'BreadcrumbList',itemListElement:[
-      ['Trang chủ',site.base+'/'],[site.nav[a.section],site.base+'/'+a.section+'/'],[a.title,link]
+      ['Trang chủ',site.base+'/'],[site.nav[a.categories[0]],site.base+'/'+a.categories[0]+'/'],[a.title,link]
     ].map(([name,item],index)=>({'@type':'ListItem',position:index+1,name,item}))});
     return JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c');
   });

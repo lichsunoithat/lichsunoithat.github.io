@@ -2,15 +2,18 @@
   "title": "Compact HPL và bài toán khổ tấm",
   "slug": "compact-hpl",
   "section": "chat-lieu",
-  "intro": "Một vách ngăn có thể vừa chiều cao tấm nhưng vẫn gây hao hụt lớn nếu chiều rộng không hợp sơ đồ cắt. Với Compact HPL, việc chọn khổ nên bắt đầu từ kích thước từng chi tiết, hướng vân và đường vận chuyển vào công trình.",
   "body": "## Vì sao mặt cắt Compact thường có màu sẫm?\n\nCompact phát triển từ nguyên lý ép nhiều lớp giấy tẩm nhựa của laminate. Khi tăng số lớp lõi, tấm đạt chiều dày phù hợp cho nhiều chi tiết tự đỡ theo thiết kế. Màu sẫm thường thấy ở cạnh đến từ lõi kraft tẩm nhựa phenolic, ngoài ra còn có loại lõi màu.\n\nKhác với HPL mỏng cần dán lên nền cho nhiều ứng dụng, Compact có thể để lộ cạnh đã gia công. Khi dùng cho vách hoặc cánh locker, cần đối chiếu khoảng cách liên kết, tải của bản lề và điều kiện vệ sinh theo hướng dẫn nhà sản xuất.\n\n### Dữ liệu cần có khi lập sơ đồ cắt\n\n| Hạng mục | Thông tin đối chiếu |\n| --- | --- |\n| Kích thước hữu dụng | Đo phần tấm dùng được sau khi trừ biên cần xén. |\n| Kích thước chi tiết | Tách chiều dài, chiều rộng và số lượng của từng cánh hoặc vách. |\n| Hướng đặt | Đánh dấu hướng vân, bề rộng đường cắt và vị trí mối nối. |\n\n## Ghi chú hiện trường & lỗi gia công\n\nVẽ sơ đồ cả hai phương án trên cùng danh sách chi tiết và tính phần dư sau mỗi đường cắt. Tấm dài có thể giảm mối nối nhưng cần kiểm tra lối vào, thang hàng và khả năng thao tác. Quy cách trong catalogue cần được xác nhận lại khi đặt hàng.",
   "modified": "2026-12-03",
-  "order": 4,
   "sources": [
     {
       "label": "Formica · Cấu tạo và ứng dụng của compact laminate",
       "url": "https://formica.com/vi-vn/campaigns/undated/compact"
     }
   ],
-  "dataset": "Dữ liệu cần có khi lập sơ đồ cắt"
+  "dataset": "Dữ liệu cần có khi lập sơ đồ cắt",
+  "categories": [
+    "chat-lieu"
+  ],
+  "description": "Một vách ngăn có thể vừa chiều cao tấm nhưng vẫn gây hao hụt lớn nếu chiều rộng không hợp sơ đồ cắt. Với Compact HPL, việc chọn khổ nên bắt đầu từ kích thước từng chi tiết, hướng vân và đường vận chuyển vào công trình.",
+  "published": "2026-12-03"
 }

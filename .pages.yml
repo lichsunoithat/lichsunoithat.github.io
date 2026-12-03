@@ -3,7 +3,7 @@ media:
     label: Thư viện ảnh
     input: src/assets/images
     output: /assets/images
-    extensions: [jpg, jpeg, png, webp, avif, gif]
+    extensions: [webp]
 content:
   - name: categories
     label: Danh mục
@@ -22,20 +22,22 @@ content:
     path: content/articles
     filename: '{fields.slug}.json'
     format: json
-    view: {primary: title, fields: [title, section, modified]}
+    view: {primary: title, fields: [title, categories, published], sort: [published, title], default: {sort: published, order: desc}}
     fields:
       - {name: title, label: Tiêu đề, type: string, required: true}
       - {name: slug, label: Đường dẫn bài, type: string, required: true}
-      - name: section
+      - {name: section, label: URL gốc, type: string, hidden: true}
+      - name: categories
         label: Danh mục
         type: reference
         required: true
-        options: {collection: categories, value: '{fields.slug}', label: '{fields.title}'}
-      - {name: intro, label: Tóm tắt, type: text, required: true}
+        options: {collection: categories, value: '{fields.slug}', label: '{fields.title}', multiple: true}
+      - {name: description, label: Mô tả SEO, type: text, required: true}
+      - {name: published, label: Ngày đăng, type: date, required: true}
       - {name: modified, label: Ngày cập nhật, type: date, required: true}
       - {name: cover, label: Ảnh bìa, type: image}
-      - {name: alt, label: Mô tả ảnh bìa, type: string}
-      - {name: body, label: Nội dung, type: rich-text, required: true}
+      - {name: alt, label: Văn bản thay thế ảnh bìa (alt), type: string}
+      - {name: body, label: Soạn thảo bài viết, type: rich-text, required: true}
       - name: sources
         label: Nguồn tham khảo
         type: object
@@ -44,4 +46,3 @@ content:
           - {name: label, label: Tên nguồn, type: string, required: true}
           - {name: url, label: URL, type: string, required: true}
       - {name: dataset, label: Tên bảng dữ liệu, type: string}
-      - {name: order, label: Thứ tự hiển thị, type: number}

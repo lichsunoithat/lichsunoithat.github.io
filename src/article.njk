@@ -6,8 +6,17 @@ pagination:
   alias: article
 permalink: "/{{article.section}}/{{article.slug}}/index.html"
 ---
-<article class="paper"><a class="kicker" href="/{{article.section}}/">{{site.nav[article.section] | escape}}</a><h1>{{article.title | escape}}</h1><p class="intro">{{article.intro | escape}}</p><div class="byline">Ban Biên tập Lịch Sử Nội Thất · Cập nhật <time datetime="{{article.modified | escape}}">{{article.modified | escape}}</time></div>
+<div class="post-layout"><article class="paper">
+<div class="tags">{% for category in article.categories %}<a class="kicker" href="/{{category}}/">{{site.nav[category] | escape}}</a>{% endfor %}</div><h1>{{article.title | escape}}</h1><div class="byline">Ban Biên tập Lịch Sử Nội Thất · Cập nhật <time datetime="{{article.modified | escape}}">{{article.modified | escape}}</time></div>
 {% if article.cover %}<figure><img src="{{article.cover | escape}}" alt="{{article.alt | escape}}"></figure>{% endif %}
 {{article.body | markdown | safe}}
-{% if article.sources and article.sources.length %}<h2>Nguồn tư liệu đối chiếu</h2><ul>{% for source in article.sources %}<li><a href="{{source.url | escape}}">{{source.label | escape}}</a></li>{% endfor %}</ul>{% endif %}
-</article><script type="application/ld+json">{{article | articleSchema(site,page.url) | safe}}</script>
+{% if article.sources and article.sources.length %}<h2>Nguồn tư liệu đối chiếu</h2><ul>{% for source in article.sources %}<li><a href="{{source.url | escape}}" rel="nofollow">{{source.label | escape}}</a></li>{% endfor %}</ul>{% endif %}
+</article>
+<aside class="post-sidebar" aria-label="Khám phá thêm" data-pagefind-ignore="all">
+{% for group in articles | sidebarGroups(article) %}
+{% if group.posts.length %}
+<section><h2>{{group.title}}</h2><ul>
+{% for post in group.posts %}<li><a href="/{{post.section}}/{{post.slug}}/">{{post.title | escape}}</a></li>{% endfor %}
+</ul></section>
+{% endif %}{% endfor %}
+</aside></div><script type="application/ld+json">{{article | articleSchema(site,page.url) | safe}}</script>

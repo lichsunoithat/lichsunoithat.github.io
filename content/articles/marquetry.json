@@ -2,15 +2,18 @@
   "title": "Marquetry và nghệ thuật ghép hình veneer",
   "slug": "marquetry",
   "section": "chat-lieu",
-  "intro": "Một đường chéo trên cánh tủ có thể là ranh giới giữa hai lá gỗ cùng loài. Khi người thợ xoay hướng thớ, ánh sáng khiến hai mảng hiện lên khác sắc. Đó là một cách tạo hình bằng chính vật liệu thay vì vẽ lên mặt gỗ.",
   "body": "## Từ tranh ghép gỗ đến bản đồ cắt\n\nKhông gian studiolo ở Gubbio thời Phục Hưng cho thấy thợ intarsia đã dùng nhiều loại gỗ để tạo ảo giác chiều sâu. Marquetry khai thác một nguyên lý thị giác gần gũi bằng cách ghép những miếng veneer thành hình trên nền. Hai kỹ thuật có quan hệ lịch sử nhưng khác cách đặt miếng ghép.\n\nTrong sản xuất hiện đại, bản vẽ số giúp chia mảng và lặp lại đường cắt. Tuy vậy, hướng thớ, độ sáng của từng lá và vị trí nối vẫn cần quyết định ngay khi xếp vật liệu. Họa tiết đều trên màn hình có thể nhìn lệch sau khi đánh bóng.\n\n### Đọc một bố cục ghép gỗ\n\n| Hạng mục | Thông tin đối chiếu |\n| --- | --- |\n| Trục đối xứng | Xác định đường giữa trên toàn bộ hệ cánh. |\n| Độ tương phản | So các lá dưới cùng một hướng chiếu sáng. |\n| Khe cánh | Đặt đường chia cánh lên bản vẽ trước khi cắt lá. |\n\n## Ghi chú hiện trường & lỗi gia công\n\nKhi chia một họa tiết cho nhiều cánh, đánh dấu trục đối xứng trên toàn bộ bản vẽ rồi trừ khe cánh và đường cưa. Đặt các lá dưới cùng hướng sáng trước khi ép để phát hiện mảng bị đảo chiều ngoài ý muốn.",
   "modified": "2026-12-03",
-  "order": 5,
   "sources": [
     {
       "label": "Studiolo ở Gubbio, The Metropolitan Museum of Art",
       "url": "https://www.metmuseum.org/art/collection/search/198556"
     }
   ],
-  "dataset": "Đọc một bố cục ghép gỗ"
+  "dataset": "Đọc một bố cục ghép gỗ",
+  "categories": [
+    "chat-lieu"
+  ],
+  "description": "Một đường chéo trên cánh tủ có thể là ranh giới giữa hai lá gỗ cùng loài. Khi người thợ xoay hướng thớ, ánh sáng khiến hai mảng hiện lên khác sắc. Đó là một cách tạo hình bằng chính vật liệu thay vì vẽ lên mặt gỗ.",
+  "published": "2026-12-03"
 }

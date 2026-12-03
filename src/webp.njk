@@ -1,0 +1,52 @@
+---
+permalink: /webp/index.html
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Chuyển ảnh sang WebP</title>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body><main class="paper">
+<h1>Chuyển ảnh sang WebP</h1>
+<p>Chọn ảnh tĩnh rồi tải tệp WebP để đưa vào thư viện ảnh. Ảnh được xử lý trên thiết bị của bạn.</p>
+<label for="images">Chọn ảnh</label>
+<input id="images" type="file" accept="image/jpeg,image/png,image/webp,image/avif" multiple>
+<ul id="results" aria-live="polite"></ul>
+</main><script>
+const input = document.getElementById('images');
+const results = document.getElementById('results');
+const links = [];
+input.addEventListener('change', async () => {
+  input.disabled = true;
+  for (const url of links.splice(0)) URL.revokeObjectURL(url);
+  results.replaceChildren();
+  for (const file of input.files) {
+    const row = results.appendChild(document.createElement('li'));
+    try {
+      const bitmap = await createImageBitmap(file);
+      const canvas = document.createElement('canvas');
+      const scale = Math.min(1, 2560 / Math.max(bitmap.width, bitmap.height));
+      canvas.width = Math.max(1, Math.round(bitmap.width * scale));
+      canvas.height = Math.max(1, Math.round(bitmap.height * scale));
+      canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+      bitmap.close();
+      const blob = await new Promise(resolve => canvas.toBlob(resolve, 'image/webp', 0.86));
+      if (blob?.type !== 'image/webp') throw new Error();
+      const link = document.createElement('a');
+      link.download = file.name.replace(/\.[^.]+$/, '') + '.webp';
+      link.href = URL.createObjectURL(blob);
+      links.push(link.href);
+      link.textContent = 'Tải ' + link.download;
+      row.append(link);
+    } catch {
+      row.textContent = 'Không chuyển được ảnh ' + file.name;
+    }
+  }
+  input.disabled = false;
+});
+</script></body></html>
