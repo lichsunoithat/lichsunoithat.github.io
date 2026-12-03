@@ -24,9 +24,10 @@ h1,h2,h3,h4,h5,h6,.hero h1,.paper h1,.block h2,.card h2,.card h3{font-family:"Pl
 .post-card p{margin:.45rem 0 0;color:#474b48;font-size:.95rem;line-height:1.55}
 .post-card:hover h3{text-decoration:underline}
 .post-card--compact.post-card--illustrated{display:grid;grid-template-columns:64px minmax(0,1fr)}
+.post-card--compact.post-card--illustrated .post-card__head{grid-column:1 / -1}
 .post-card--compact img{aspect-ratio:1}
 .post-card--compact h3{font-size:1.15rem}
-.post-card--compact p{font-size:.875rem}
+.post-card--compact p{font-size:.875rem;margin:0}
 .post-sidebar ul{list-style:none;padding:0}
 .post-sidebar li+li{margin-top:0}
 .menu-toggle,.search-toggle{display:none;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;padding:0;border:1px solid #cececa;border-radius:50%;background:transparent;color:inherit;cursor:pointer;flex-shrink:0}
