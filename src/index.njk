@@ -41,3 +41,21 @@ description: Chuyên trang giải phẫu chất liệu, lịch sử ra đời v�
     </section>
   {% endif %}
 {% endfor %}
+<script>
+(function(){
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('has-reveal');
+  var targets = document.querySelectorAll('#main .block, #main .post-card');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('is-visible');
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -32px 0px' });
+  targets.forEach(function(el){
+    el.classList.add('reveal');
+    io.observe(el);
+  });
+})();
+</script>
