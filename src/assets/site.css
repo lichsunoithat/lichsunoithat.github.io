@@ -65,6 +65,10 @@ html{scroll-behavior:smooth}
 .has-reveal .post-card.reveal:nth-child(4n+2){transition-delay:.06s}
 .has-reveal .post-card.reveal:nth-child(4n+3){transition-delay:.12s}
 .has-reveal .post-card.reveal:nth-child(4n+4){transition-delay:.18s}
+.share-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:2.2rem;padding-top:1.25rem;border-top:1px solid #ccc}
+.share-label{font-size:.9rem;color:#474b48;margin-right:.25rem}
+.share-btn{display:inline-flex;align-items:center;padding:.38rem .85rem;border:1px solid #bac4c4;border-radius:2rem;background:transparent;color:inherit;font:inherit;font-size:.86rem;text-decoration:none;cursor:pointer;transition:background-color .2s ease,border-color .2s ease,color .2s ease}
+.share-btn:hover{background:#e6e9e9;border-color:#354e59;color:#354e59}
 a,.cta,.menu-toggle,.search-toggle,.search-submit,.material-categories a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s cubic-bezier(.22,1,.36,1)}
 .brand .mark{transition:transform .45s cubic-bezier(.22,1,.36,1)}
 .brand:hover .mark{transform:rotate(35deg)}

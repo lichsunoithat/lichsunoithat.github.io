@@ -16,6 +16,16 @@ permalink: "/{{article.section}}/{{article.slug}}/index.html"
 {% if article.cover %}<figure><img src="{{article.cover | escape}}" alt="{{article.cover | imageAlt(article.alt) | escape}}"></figure>{% endif %}
 {{article.body | markdown | safe}}
 {% if article.sources and article.sources.length %}<h2>Nguồn tư liệu đối chiếu</h2><ul>{% for source in article.sources %}<li><a href="{{source.url | escape}}" rel="nofollow">{{source.label | escape}}</a></li>{% endfor %}</ul>{% endif %}
+{% set shareUrl = (site.base + page.url) | urlencode %}
+{% set shareTitle = article.title | urlencode %}
+<div class="share-bar" data-pagefind-ignore="all" aria-label="Chia sẻ bài viết">
+  <span class="share-label">Chia sẻ bài viết:</span>
+  <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u={{shareUrl}}" target="_blank" rel="nofollow noopener noreferrer">Facebook</a>
+  <a class="share-btn" href="https://twitter.com/intent/tweet?url={{shareUrl}}&amp;text={{shareTitle}}" target="_blank" rel="nofollow noopener noreferrer">X</a>
+  <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url={{shareUrl}}" target="_blank" rel="nofollow noopener noreferrer">LinkedIn</a>
+  <button type="button" class="share-btn share-copy" data-url="{{ (site.base + page.url) | escape }}">Sao chép liên kết</button>
+</div>
+<script>(function(){var b=document.querySelector('.share-copy');if(!b||!navigator.clipboard)return;b.addEventListener('click',function(){navigator.clipboard.writeText(b.dataset.url).then(function(){var t=b.textContent;b.textContent='Đã sao chép';setTimeout(function(){b.textContent=t},1800)})})})();</script>
 </article>
 <aside class="post-sidebar" aria-label="Khám phá thêm" data-pagefind-ignore="all">
 {% for group in articles | sidebarGroups(article) %}
