@@ -14,7 +14,14 @@ content:
     view: {primary: title, fields: [title, slug, order]}
     fields:
       - {name: title, label: Tên danh mục, type: string, required: true}
-      - {name: slug, label: Đường dẫn, type: string, required: true, description: Dùng chữ thường không dấu và dấu gạch ngang. Giữ slug khi đổi tên danh mục đã có bài.}
+      - name: slug
+        label: Đường dẫn
+        type: string
+        required: true
+        description: Dùng chữ thường không dấu và dấu gạch ngang. Giữ slug khi đổi tên danh mục đã có bài.
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: "Chỉ dùng chữ thường không dấu (a-z), số (0-9) và dấu gạch ngang (-) ở giữa các từ."
       - {name: order, label: Thứ tự, type: number}
   - name: articles
     label: Bài viết
@@ -24,15 +31,34 @@ content:
     format: json
     view: {primary: title, fields: [title, categories, published], sort: [published, title], default: {sort: published, order: desc}}
     fields:
-      - {name: title, label: Tiêu đề, type: string, required: true}
-      - {name: slug, label: Đường dẫn bài, type: string, required: true}
+      - name: title
+        label: Tiêu đề
+        type: string
+        required: true
+        description: Khuyến nghị 55–65 ký tự để không bị cắt trên Google (giới hạn kỹ thuật tối đa 90 ký tự).
+        options:
+          maxlength: 90
+      - name: slug
+        label: Đường dẫn bài
+        type: string
+        required: true
+        description: Dùng chữ thường không dấu và dấu gạch ngang (ví dụ compact-hpl).
+        pattern:
+          regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+          message: "Chỉ dùng chữ thường không dấu (a-z), số (0-9) và dấu gạch ngang (-) ở giữa các từ."
       - {name: section, label: URL gốc, type: string, hidden: true}
       - name: categories
         label: Danh mục
         type: reference
         required: true
         options: {collection: categories, value: '{fields.slug}', label: '{fields.title}', multiple: true}
-      - {name: description, label: Mô tả SEO, type: text, required: true}
+      - name: description
+        label: Mô tả SEO
+        type: text
+        required: true
+        description: Khuyến nghị 140–160 ký tự, chứa từ khóa chính (tối đa 160 ký tự).
+        options:
+          maxlength: 160
       - {name: published, label: Ngày đăng, type: date, required: true}
       - {name: modified, label: Ngày cập nhật, type: date, required: true}
       - {name: cover, label: Ảnh bìa, type: image}
