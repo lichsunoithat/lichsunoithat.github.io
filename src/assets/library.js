@@ -105,7 +105,7 @@ async function initializeArchive() {
   try { records = await catalog(); } catch { status.textContent = 'Không tải được danh mục.'; return; }
   const byUrl = new Map(records.map(record => [record.url, record]));
   const values = Object.fromEntries(facets.map(name => [name, [...new Set(records.flatMap(record => record[name]))].sort((a,b)=>a.localeCompare(b,'vi'))]));
-  for (const name of facets) if (params.has(name)) selections[name].add(params.get(name));
+  for (const name of facets) params.getAll(name).forEach(value => selections[name].add(value));
   document.querySelector('#archive-q').value = params.get('q') || '';
 
   function makeOptions(name, container, searchable) {
