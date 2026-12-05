@@ -79,7 +79,6 @@ if (archiveSearch) {
   let limit = 12;
   async function search(query) {
     const url = new URL(location.href);
-    for (const name of ['period', 'style', 'region', 'material']) url.searchParams.delete(name);
     query ? url.searchParams.set('q', query) : url.searchParams.delete('q');
     history.replaceState(null, '', url);
     if (!query) {
