@@ -52,6 +52,22 @@ content:
         type: reference
         required: true
         options: {collection: categories, value: '{fields.slug}', label: '{fields.title}', multiple: true}
+      - name: periods
+        label: Thời kỳ
+        type: select
+        options:
+          multiple: true
+          values:
+            - {name: co-dai, label: Cổ đại}
+            - {name: trung-co, label: Trung cổ}
+            - {name: phuc-hung, label: Phục hưng}
+            - {name: baroque-rococo, label: "Baroque & Rococo"}
+            - {name: tan-co-dien, label: Tân cổ điển}
+            - {name: hien-dai-som, label: Hiện đại sớm}
+            - {name: duong-dai, label: Đương đại}
+      - {name: styles, label: Phong cách, type: string, list: true}
+      - {name: regions, label: Khu vực, type: string, list: true}
+      - {name: materials, label: Vật liệu, type: string, list: true}
       - name: description
         label: Mô tả SEO
         type: text

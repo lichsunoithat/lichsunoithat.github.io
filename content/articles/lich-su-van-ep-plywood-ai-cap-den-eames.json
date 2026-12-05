@@ -1,4 +1,16 @@
 {
+  "periods": [
+    "co-dai",
+    "hien-dai-som"
+  ],
+  "styles": [],
+  "regions": [
+    "Địa Trung Hải",
+    "Bắc Mỹ"
+  ],
+  "materials": [
+    "Gỗ"
+  ],
   "title": "Lịch sử ván ép Plywood: Từ Ai Cập cổ đại đến ghế Eames",
   "slug": "lich-su-van-ep-plywood-ai-cap-den-eames",
   "section": "chat-lieu",

@@ -1,0 +1,8 @@
+<div class="timeline-shell" data-pagefind-ignore="all">
+  <nav class="timeline" aria-label="Dòng thời gian nội thất">
+    {% for period in periods %}
+    <a href="/tra-cuu/?period={{ period.id }}" {% if period.id in (article.periods or []) %}aria-current="true"{% endif %}>{{ period.label }}</a>
+    {% endfor %}
+  </nav>
+  <a class="timeline-filter" href="/tra-cuu/#bo-loc">Bộ lọc</a>
+</div>

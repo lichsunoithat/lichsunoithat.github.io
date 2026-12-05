@@ -1,0 +1,12 @@
+{% macro beforeAfter(before, after, label) %}
+<figure class="before-after" data-before-after>
+  <div class="before-after-stage">
+    <img src="{{ after.src | escape }}" alt="{{ after.alt | escape }}" loading="lazy" decoding="async">
+    <img src="{{ before.src | escape }}" alt="{{ before.alt | escape }}" loading="lazy" decoding="async">
+  </div>
+  <figcaption>
+    <label>{{ label | escape }} <input type="range" min="0" max="100" value="50"></label>
+    <span>Ảnh trước / ảnh sau</span>
+  </figcaption>
+</figure>
+{% endmacro %}

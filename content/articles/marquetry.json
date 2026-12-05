@@ -1,4 +1,23 @@
 {
+  "periods": [
+    "phuc-hung",
+    "baroque-rococo"
+  ],
+  "styles": [],
+  "regions": [
+    "Châu Âu"
+  ],
+  "materials": [
+    "Gỗ"
+  ],
+  "cover": "/assets/images/studiolo-gubbio.webp",
+  "caption": {
+    "title": "Studiolo từ cung điện công tước ở Gubbio",
+    "creator": "Thiết kế Francesco di Giorgio Martini, chế tác tại xưởng Giuliano và Benedetto da Maiano",
+    "year": "Khoảng 1478–1482",
+    "location": "The Metropolitan Museum of Art, New York",
+    "source": "https://www.metmuseum.org/art/collection/search/198556"
+  },
   "title": "Marquetry là gì? Kỹ thuật ghép gỗ veneer và cách triển khai bản vẽ",
   "slug": "marquetry",
   "section": "chat-lieu",

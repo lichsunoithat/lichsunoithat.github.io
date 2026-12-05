@@ -1,0 +1,8 @@
+{% macro searchForm(id, label, placeholder) %}
+<form id="{{ id }}" class="lookup" action="/tra-cuu/" role="search" aria-label="{{ label }}">
+  <label class="sr-only" for="{{ id }}-q">{{ label }}</label>
+  <input id="{{ id }}-q" type="search" name="q" placeholder="{{ placeholder }}" data-suggest>
+  <button type="submit">Tìm kiếm</button>
+  <ul class="suggestions" hidden></ul>
+</form>
+{% endmacro %}

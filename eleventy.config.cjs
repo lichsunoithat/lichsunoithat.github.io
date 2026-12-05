@@ -13,8 +13,42 @@ module.exports = function(config) {
     const token = tokens[index];
     const alt = imageAlternatives.get(token.attrGet('src'));
     if (alt !== undefined) token.children = [{type:'text', content:alt}];
+    token.attrSet('loading', 'lazy');
+    token.attrSet('decoding', 'async');
+    for (const [key, value] of Object.entries(imageAttributes(token.attrGet('src'), 'body'))) token.attrSet(key, String(value));
     return renderImage(tokens, index, options, env, renderer);
   };
+  const localImages = {
+    'studiolo-gubbio': [600, 480, 360], 'contemporary-luxury': [1200, 670, 480],
+    'compact-hpl': [800, 400, 400], 'go-veneer': [800, 400, 400],
+    'pergo': [800, 400, 400], 'polytec': [800, 400, 400],
+    'tam-cdf': [800, 400, 400], 'tam-laminate-hpl': [800, 400, 400]
+  };
+  const escape = markdown.utils.escapeHtml;
+  const imageAttributes = (url, placement) => {
+    const key = /^\/assets\/images\/([a-z0-9-]+)\.webp$/.exec(url)?.[1];
+    if (!key || !Object.hasOwn(localImages, key)) return {};
+    const [width, height, small] = localImages[key];
+    return {
+      width, height,
+      srcset: `/assets/images/${key}-${small}.webp ${small}w, ${url} ${width}w`,
+      sizes: placement === 'card' ? '(max-width: 640px) 92vw, (max-width: 1024px) 45vw, 22vw' : '(max-width: 640px) 92vw, 750px'
+    };
+  };
+  config.addFilter('responsiveImage', (src, alt, placement) => {
+    const attributes = {src, alt: alt || '', decoding: 'async', ...imageAttributes(src, placement)};
+    if (placement === 'card') attributes.loading = 'lazy';
+    return '<img ' + Object.entries(attributes).map(([key, value]) => `${key}="${escape(String(value))}"`).join(' ') + '>';
+  });
+  config.addFilter('catalog', (articles, periods) => JSON.stringify(articles.map(article => ({
+    title: article.title, description: article.description, url: `/${article.section}/${article.slug}/`,
+    period: article.periods || [], style: article.styles || [], region: article.regions || [],
+    material: article.materials || [],
+    keywords: (article.periods || []).map(id => periods.find(period => period.id === id)?.label || id)
+  }))));
+  markdown.enable('table');
+  markdown.renderer.rules.table_open = () => '<div class="table-scroll" tabindex="0" role="region" aria-label="Bảng dữ liệu"><table>';
+  markdown.renderer.rules.table_close = () => '</table></div>';
   config.addWatchTarget('content');
   config.addGlobalData('viewEndpoint', () => process.env.VIEW_ENDPOINT || '');
   config.addFilter('topicArticles', (articles, slug) => articles
