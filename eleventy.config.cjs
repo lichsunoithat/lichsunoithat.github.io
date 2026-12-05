@@ -40,12 +40,7 @@ module.exports = function(config) {
     if (placement === 'card') attributes.loading = 'lazy';
     return '<img ' + Object.entries(attributes).map(([key, value]) => `${key}="${escape(String(value))}"`).join(' ') + '>';
   });
-  config.addFilter('catalog', (articles, periods) => JSON.stringify(articles.map(article => ({
-    title: article.title, description: article.description, url: `/${article.section}/${article.slug}/`,
-    period: article.periods || [], style: article.styles || [], region: article.regions || [],
-    material: article.materials || [],
-    keywords: (article.periods || []).map(id => periods.find(period => period.id === id)?.label || id)
-  }))));
+  config.addFilter('catalog', articles => JSON.stringify(articles.map(({title,description,section,slug}) => ({title,description,url:'/'+section+'/'+slug+'/'}))));
   markdown.enable('table');
   markdown.renderer.rules.table_open = () => '<div class="table-scroll" tabindex="0" role="region" aria-label="Bảng dữ liệu"><table>';
   markdown.renderer.rules.table_close = () => '</table></div>';

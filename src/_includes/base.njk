@@ -24,10 +24,8 @@
     <div class="drawer-heading"><strong>Khám phá thư viện</strong><form method="dialog"><button aria-label="Đóng menu">Đóng</button></form></div>
     {{ searchForm("drawer-search", "Tra cứu trong menu", "Tìm trong thư viện…") }}
     <nav aria-label="Chuyên mục trên di động">{% for key,name in site.nav %}<a href="/{{ key }}/">{{ name | escape }}</a>{% endfor %}</nav>
-    <nav aria-label="Niên biểu trên di động">{% for period in periods %}<a href="/tra-cuu/?period={{ period.id }}">{{ period.label }}</a>{% endfor %}</nav>
   </dialog>
 </header>
-{% include "timeline.njk" %}
 {% include "breadcrumbs.njk" %}
 <main id="main" data-pagefind-body>{{content | safe}}</main><footer><a class="brand" href="/">Lịch Sử Nội Thất</a><a href="/ve-chung-toi/">Chính sách biên tập &amp; hiệu đính</a></footer>
 <script type="module" src="/assets/library.js"></script>
