@@ -84,6 +84,7 @@ document.querySelectorAll('[data-suggest]').forEach(input => {
   });
 });
 
+
 const archive = document.querySelector('#archive-filter');
 if (archive) initializeArchive();
 
@@ -91,93 +92,102 @@ async function initializeArchive() {
   const status = document.querySelector('#archive-status');
   const results = document.querySelector('#archive-results');
   const more = document.querySelector('#archive-more');
-  const facets = ['period', 'style', 'region', 'material'];
-  const parameters = new URLSearchParams(location.search);
-  let revision = 0;
-  let timer;
-  let pagefind;
-  let matches = [];
-  let limit = 12;
+  const filterBar = document.querySelector('.filter-bar');
+  const drawer = document.querySelector('#filter-drawer');
+  const advanced = ['region', 'material'];
+  const facets = ['period', 'style', ...advanced];
+  const labels = {period: 'Thời kỳ', style: 'Phong cách', region: 'Khu vực', material: 'Vật liệu'};
+  const selections = Object.fromEntries(facets.map(name => [name, new Set()]));
+  const params = new URLSearchParams(location.search);
+  let revision = 0, timer, pagefind, matches = [], limit = 12;
   status.textContent = 'Đang tải thư viện…';
   let records;
-  try {
-    records = await catalog();
-  } catch {
-    status.textContent = 'Không tải được danh mục. Vui lòng tải lại trang.';
-    return;
-  }
+  try { records = await catalog(); } catch { status.textContent = 'Không tải được danh mục.'; return; }
   const byUrl = new Map(records.map(record => [record.url, record]));
-  for (const name of facets.slice(1)) {
-    const values = [...new Set(records.flatMap(record => record[name]))].sort((a, b) => a.localeCompare(b, 'vi'));
-    values.forEach(value => archive.elements[name].add(new Option(value, value)));
-  }
-  for (const name of ['q', ...facets]) archive.elements[name].value = parameters.get(name) || '';
-  function render() {
-    results.replaceChildren(...matches.slice(0, limit).map(record => {
-      const item = document.createElement('li');
-      const heading = document.createElement('h2');
-      const link = document.createElement('a');
-      link.href = record.url;
-      link.textContent = record.title;
-      const description = document.createElement('p');
-      description.textContent = record.description || '';
-      heading.append(link);
-      item.append(heading, description);
-      return item;
+  const values = Object.fromEntries(facets.map(name => [name, [...new Set(records.flatMap(record => record[name]))].sort((a,b)=>a.localeCompare(b,'vi'))]));
+  for (const name of facets) if (params.has(name)) selections[name].add(params.get(name));
+  document.querySelector('#archive-q').value = params.get('q') || '';
+
+  function makeOptions(name, container, searchable) {
+    const host = container.querySelector(searchable ? '.facet-options' : '.drawer-options');
+    host.replaceChildren(...values[name].map(value => {
+      const label = document.createElement('label');
+      label.className = 'facet-option';
+      const input = document.createElement('input');
+      input.type = 'checkbox'; input.value = value; input.checked = selections[name].has(value);
+      input.addEventListener('change', () => {
+        input.checked ? selections[name].add(value) : selections[name].delete(value);
+        sync(); schedule();
+      });
+      const text = document.createElement('span'); text.textContent = value;
+      label.append(input,text); return label;
     }));
-    status.textContent = matches.length ? `${matches.length} bài viết` : 'Chưa có bài viết phù hợp với lựa chọn của bạn.';
-    more.hidden = matches.length <= limit;
+    if (searchable) container.querySelector('.facet-search').addEventListener('input', event => {
+      const q=normalize(event.target.value);
+      host.querySelectorAll('.facet-option').forEach(row=>row.hidden=!normalize(row.textContent).includes(q));
+    });
   }
-  async function update(current) {
-    const values = new FormData(archive);
-    const query = values.get('q').trim();
-    const url = new URL(location.href);
-    for (const [name, value] of values) {
-      if (value.trim()) url.searchParams.set(name, value.trim());
-      else url.searchParams.delete(name);
+  document.querySelectorAll('[data-options]').forEach(pop=>makeOptions(pop.dataset.options,pop,true));
+  advanced.forEach(name=>makeOptions(name,document.querySelector('[data-drawer-facet="'+name+'"]'),false));
+
+  function sync() {
+    document.querySelectorAll('[data-facet]').forEach(button=>{
+      const name=button.dataset.facet, count=selections[name].size;
+      button.classList.toggle('is-active',count>0);
+      button.querySelector('.pill-count').textContent=count;
+      button.querySelector('.pill-count').hidden=!count;
+      document.querySelectorAll('[data-options="'+name+'"] input').forEach(i=>i.checked=selections[name].has(i.value));
+    });
+    advanced.forEach(name=>document.querySelectorAll('[data-options="'+name+'"],[data-drawer-facet="'+name+'"] input').forEach(i=>i.checked=selections[name].has(i.value)));
+    const count=advanced.reduce((sum,n)=>sum+selections[n].size,0);
+    const moreChip=document.querySelector('.more-count');moreChip.textContent=count||'';moreChip.hidden=!count;
+    const chips=document.querySelector('.active-chip-list');
+    chips.replaceChildren();
+    for(const name of facets) for(const value of selections[name]){
+      const chip=document.createElement('button');chip.type='button';chip.className='active-chip';chip.textContent=labels[name]+': '+value+' ×';
+      chip.addEventListener('click',()=>{selections[name].delete(value);sync();schedule()});chips.append(chip);
     }
-    history.replaceState(null, '', url);
-    markPeriod(values.get('period'));
-    revealCurrentPeriod();
-    const filtered = records.filter(record => facets.every(name => !values.get(name) || record[name].includes(values.get(name))));
-    let next = filtered;
-    if (query) {
-      const metadata = filtered.filter(record => matchWords(normalize([
-        record.title, record.description, ...record.keywords, ...facets.flatMap(name => record[name])
-      ].join(' ')), query));
-      next = metadata;
-      try {
-        pagefind ||= import('/pagefind/pagefind.js');
-        const response = await (await pagefind).search(query);
-        const eligible = new Set(filtered);
-        const indexed = await Promise.all(response.results.map(result => result.data()));
-        next = [...new Set([...metadata, ...indexed.map(item => byUrl.get(item.url)).filter(record => eligible.has(record))])];
-      } catch {
-        // Metadata remains searchable if the full-text index cannot load.
-      }
+    const active=document.querySelector('.active-filters');active.hidden=!chips.children.length;
+  }
+  function render(){
+    results.replaceChildren(...matches.slice(0,limit).map(record=>{
+      const li=document.createElement('li'),h=document.createElement('h2'),a=document.createElement('a'),p=document.createElement('p');
+      a.href=record.url;a.textContent=record.title;p.textContent=record.description||'';h.append(a);li.append(h,p);return li;
+    }));
+    status.textContent=matches.length+' kết quả';
+    more.hidden=matches.length<=limit;
+  }
+  async function update(current){
+    const query=document.querySelector('#archive-q').value.trim(), url=new URL(location.href);
+    for(const name of ['q',...facets]) url.searchParams.delete(name);
+    if(query)url.searchParams.set('q',query);
+    for(const name of facets)for(const value of selections[name])url.searchParams.append(name,value);
+    history.replaceState(null,'',url);
+    markPeriod(selections.period.values().next().value||'');revealCurrentPeriod();
+    const filtered=records.filter(record=>facets.every(name=>!selections[name].size||[...selections[name]].some(v=>record[name].includes(v))));
+    let next=filtered;
+    if(query){
+      const metadata=filtered.filter(record=>matchWords(normalize([record.title,record.description,...record.keywords,...facets.flatMap(n=>record[n])].join(' ')),query));
+      next=metadata;
+      try{pagefind||=import('/pagefind/pagefind.js');const response=await(await pagefind).search(query);const eligible=new Set(filtered);const indexed=await Promise.all(response.results.map(r=>r.data()));next=[...new Set([...metadata,...indexed.map(r=>byUrl.get(r.url)).filter(r=>eligible.has(r))])]}catch{}
     }
-    if (current !== revision) return;
-    matches = next;
-    limit = 12;
-    render();
+    if(current!==revision)return;matches=next;limit=12;render();
   }
-  function schedule(delay = 0) {
-    clearTimeout(timer);
-    const current = ++revision;
-    timer = setTimeout(() => update(current), delay);
-  }
-  archive.addEventListener('input', event => schedule(event.target.name === 'q' ? 160 : 0));
-  archive.addEventListener('submit', event => {
-    event.preventDefault();
-    schedule();
-  });
-  archive.addEventListener('reset', () => schedule());
-  more.addEventListener('click', () => {
-    limit += 12;
-    render();
-    results.children[limit - 12]?.querySelector('a')?.focus();
-  });
-  schedule();
+  function schedule(delay=0){clearTimeout(timer);const current=++revision;timer=setTimeout(()=>update(current),delay)}
+  document.querySelectorAll('[data-facet]').forEach(button=>button.addEventListener('click',()=>{
+    const pop=document.querySelector(button.getAttribute('aria-controls')),open=pop.hidden;
+    document.querySelectorAll('.filter-popover').forEach(p=>p.hidden=true);document.querySelectorAll('[data-facet]').forEach(b=>b.setAttribute('aria-expanded','false'));
+    pop.hidden=!open;button.setAttribute('aria-expanded',String(open));
+  }));
+  document.addEventListener('click',e=>{if(!e.target.closest('.filter-controls')){document.querySelectorAll('.filter-popover').forEach(p=>p.hidden=true);document.querySelectorAll('[data-facet]').forEach(b=>b.setAttribute('aria-expanded','false'))}});
+  document.querySelectorAll('[data-open-filters]').forEach(b=>b.addEventListener('click',()=>drawer.showModal()));
+  document.querySelectorAll('[data-close-filters]').forEach(b=>b.addEventListener('click',()=>drawer.close()));
+  document.querySelectorAll('[data-clear-filters]').forEach(b=>b.addEventListener('click',()=>{facets.forEach(n=>selections[n].clear());sync();schedule()}));
+  document.querySelector('#archive-q').addEventListener('input',()=>schedule(140));
+  more.addEventListener('click',()=>{limit+=12;render()});
+  let previous=window.scrollY;
+  window.addEventListener('scroll',()=>{const current=window.scrollY;if(current<previous-6)filterBar.classList.remove('is-hidden');else if(current>previous+6&&current>180)filterBar.classList.add('is-hidden');previous=current},{passive:true});
+  sync();schedule();
 }
 
 const toc = document.querySelector('.reading-toc');
