@@ -68,6 +68,9 @@ dialog::backdrop { background: #22251dc4; }
 .breadcrumbs li + li::before { content: "/"; margin-right: .6rem; color: var(--accent); }
 .hero { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); align-items: center; gap: clamp(1.5rem, 4vw, 5rem); padding: clamp(2rem, 5vw, 5rem) var(--gutter); background: var(--surface); }
 .hero-copy { max-width: 34rem; }
+.hero-text-only { min-height: min(72vh, 760px); grid-template-columns: minmax(0, 1fr); place-items: center; text-align: center; }
+.hero-text-only .hero-copy { max-width: 52rem; }
+.hero-text-only .hero-copy > p:not(.kicker) { max-width: 48ch; margin-inline: auto; font-size: clamp(1rem, 1.5vw, 1.2rem); }
 .hero h1 { font-size: clamp(3.25rem, 7.3vw, 7.8rem); letter-spacing: -.065em; line-height: .98; margin: .24em 0; }
 .hero-copy > p:not(.kicker) { max-width: 36ch; color: var(--muted); }
 .kicker, .post-card small { font-size: .78rem; color: var(--accent); }
