@@ -1,0 +1,27 @@
+{
+  "title": "Thang đo bền màu ánh sáng (Blue Wool Scale) và kháng tia UV trong nội thất",
+  "slug": "thang-do-ben-mau-anh-sang-blue-wool-scale-khang-uv",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải thích thang đo bền màu ánh sáng Blue Wool Scale (cấp 1 đến 8 theo ISO 105-B02) và chỉ số kháng tia UV khi chọn vải bọc, da, rèm cửa và laminate.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Thang đo bền màu ánh sáng (Blue Wool Scale) theo chuẩn ISO 105-B02 đánh giá mức độ chống phai màu của vải bọc, rèm cửa, da và bề mặt trang trí dưới tác động tia UV. Thang chia từ cấp 1 (phai rất nhanh) đến cấp 8 (bền màu cao), trong đó nội thất gần cửa kính cần tối thiểu cấp 5–6.**\n\nKhi đặt sofa [vải bọc len](/chat-lieu/vai-boc-len-noi-that/), [vải polyester](/chat-lieu/vai-polyester-noi-that/) hoặc [da bọc nội thất](/chat-lieu/da-boc-noi-that/) cạnh vách kính lớn hướng Tây, hiện tượng bạc màu loang lổ thường xuất hiện chỉ sau 1–2 năm nếu vật liệu không đạt chuẩn **thang đo bền màu ánh sáng**. Hiểu đúng bảng **Blue Wool Scale** giúp kiến trúc sư chọn vật liệu giữ màu ổn định.\n\n## Cơ chế thử nghiệm đèn hồ quang Xenon và thang 8 dải len xanh\n\n**Trong phép thử ISO 105-B02, mẫu vật liệu nội thất được đặt cùng 8 dải vải len nhuộm xanh chuẩn (từ số 1 đến số 8) dưới ánh sáng đèn hồ quang Xenon mô phỏng quang phổ mặt trời. Thời gian để màu phai ở mỗi cấp tăng theo cấp số nhân, gấp đôi so với cấp liền trước.**\n\nCụ thể, nếu mẫu vải thử nghiệm bắt đầu đổi màu tương đương với dải len số 5 thì vật liệu được xếp hạng **Blue Wool 5**. Nhờ quy luật tăng gấp đôi thời gian phơi sáng giữa các cấp, mức chênh lệch giữa cấp 4 và cấp 6 là gấp 4 lần khả năng chịu nắng.\n\n## Bảng phân cấp Blue Wool Scale (1 – 8) và ứng dụng chọn vật liệu\n\n**Theo thang đo bền màu ánh sáng Blue Wool Scale, cấp 1–3 chỉ phù hợp phòng kín ít ánh nắng trực tiếp, cấp 4–5 là tiêu chuẩn phổ thông cho sofa và rèm trong nhà, còn cấp 6–8 bắt buộc cho khu vực sát vách kính nắng gắt hoặc đồ nội thất ngoài trời.**\n\n| Cấp Blue Wool | Mức độ bền sáng | Thời gian giữ màu tương đối | Vị trí ứng dụng nội thất khuyến nghị |\n| :--- | :--- | :--- | :--- |\n| **Cấp 1 – 3** | Kém – Thấp | Phai nhanh dưới nắng trực tiếp | Phòng ngủ ít nắng, rèm trang trí, [veneer nhuộm](/chat-lieu/veneer-nhuom/) không phủ UV |\n| **Cấp 4** | Trung bình | Khá ổn định ở ánh sáng gián tiếp | Sofa phòng khách có rèm che, ghế ăn |\n| **Cấp 5** | Khá tốt | Bền màu dưới ánh sáng phòng nhiều kính | Rèm cửa 2 lớp, ghế văn phòng, [da bọc](/chat-lieu/da-boc-noi-that/) cao cấp |\n| **Cấp 6** | Rất tốt | Chịu nắng xiên trực tiếp nhiều giờ/ngày | Sofa đặt sát vách kính, sảnh khách sạn |\n| **Cấp 7 – 8** | Xuất sắc | Gần như không đổi màu dài hạn | Nội thất ngoài trời (Outdoor), vải Acrylic nhuộm dung dịch (Solution-dyed) |\n\n## Phân biệt bền màu ánh sáng (Lightfastness) và kháng tia UV bề mặt\n\n**Thang đo Blue Wool Scale kiểm định sự phai màu của thuốc nhuộm, còn khả năng kháng tia UV trên vật liệu cứng như [tấm laminate HPL](/chat-lieu/tam-laminate-hpl/) hay tấm polycarbonate đo mức độ không ngả vàng, không giòn nứt cấu trúc polymer theo chuẩn ISO 4892 hoặc EN 438.**\n\nĐể bảo vệ nội thất toàn diện ở các căn hộ có mặt dựng kính lớn, giải pháp hiệu quả là kết hợp chọn vải bọc đạt tối thiểu **Blue Wool 5–6** với phim cách nhiệt dán kính có khả năng cản 99% tia UV (bước sóng < 400 nm).\n",
+  "dataset": {
+    "blueWoolScale": {
+      "standard": "ISO 105-B02",
+      "scaleRange": "1 - 8",
+      "sunlitWindowMinGrade": "5 - 6",
+      "outdoorMinGrade": "7 - 8",
+      "uvWavelengthNm": "< 400"
+    }
+  },
+  "sources": [
+    {
+      "title": "ISO 105-B02: Textiles - Tests for colour fastness - Colour fastness to artificial light: Xenon arc fading lamp test",
+      "url": "https://www.iso.org/"
+    }
+  ]
+}
