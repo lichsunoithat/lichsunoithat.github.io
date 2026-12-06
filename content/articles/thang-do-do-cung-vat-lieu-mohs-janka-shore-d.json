@@ -1,0 +1,32 @@
+{
+  "title": "Thang đo độ cứng vật liệu: Mohs, Janka và Shore D khác nhau ra sao?",
+  "slug": "thang-do-do-cung-vat-lieu-mohs-janka-shore-d",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Phân biệt 3 thang đo độ cứng vật liệu nội thất: Mohs (chống trầy xước đá, gốm), Janka (chống lõm gỗ, tre) và Shore D (độ cứng nhựa, solid surface, sơn phủ).",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Thang đo độ cứng vật liệu Mohs, Janka và Shore D đo lường 3 tính chất cơ học hoàn toàn khác nhau: Mohs đánh giá khả năng chống trầy xước của khoáng vật và đá, Janka đo lực ấn lõm trên gỗ và tre, còn Shore D đo độ kháng đâm xuyên trên nhựa cứng và sơn phủ.**\n\nKhi đọc thông số kỹ thuật vật liệu nội thất, nhiều người dễ nhầm lẫn giữa các con số độ cứng vì không để ý đơn vị đi kèm. Thực tế, **thang đo độ cứng vật liệu** không thể quy đổi chéo trực tiếp cho nhau mà phải dùng đúng thang đo cho đúng nhóm vật liệu.\n\n## Thang đo Mohs: Đánh giá khả năng chống trầy xước trên đá, gốm và kính\n\n**Thang đo Mohs (từ 1 đến 10) kiểm tra độ cứng chống trầy xước bằng cách dùng 10 khoáng vật chuẩn (từ Talc = 1 đến Kim cương = 10) vạch lên bề mặt vật liệu. Vật liệu nào có chỉ số Mohs cao hơn sẽ vạch xước được vật liệu có chỉ số thấp hơn.**\n\nTrong nội thất, thang Mohs là thước đo chuẩn cho mặt bàn bếp đá và gạch men:\n\n- **Đá Marble tự nhiên (3–4 Mohs):** Mềm hơn lưỡi dao thép (~5,5 Mohs) nên dễ bị trầy khi cắt thái trực tiếp.\n- **Kính cường lực (~5,5–6 Mohs):** Chịu trầy tương đương thép thông thường.\n- **[Đá thạch anh nhân tạo](/chat-lieu/da-thach-anh-nhan-tao-engineered-quartz-cau-truc-90-cot-lieu/) và đá nung kết (7 Mohs):** Cứng hơn lưỡi dao bếp thông thường, chống trầy xước tốt trong sinh hoạt hàng ngày.\n\n## Thang đo Janka: Đo lực ấn lõm trên gỗ tự nhiên và tấm tre ép\n\n**Thang đo Janka (tính bằng lbf hoặc Newton) đo lực cần thiết để ấn một viên bi thép đường kính 11,28 mm (0,444 inch) lún sâu một nửa đường kính vào thớ gỗ. Chỉ số Janka càng cao thì sàn gỗ và mặt bàn càng khó bị móp khi rơi vật nặng hoặc kê chân bàn.**\n\nVí dụ, khi [phân biệt gỗ sồi trắng và sồi đỏ](/chat-lieu/phan-biet-go-soi-trang-va-soi-do/), gỗ sồi trắng đạt ~1.360 lbf, gỗ óc chó Mỹ ~1.010 lbf, trong khi [tấm tre ép](/chat-lieu/tam-tre-ep-noi-that/) dạng ép khối (Strand Woven) đạt tới 2.800–3.200 lbf.\n\n## Thang đo Shore D: Đo độ cứng bề mặt nhựa, Solid Surface và màng sơn\n\n**Thang đo Shore D (từ 0 đến 100) dùng đầu kim nhọn gắn lò xo chuẩn (theo ASTM D2240) ấn lên bề mặt để đo độ kháng đâm xuyên của nhựa cứng, cao su cứng và màng sơn polymer. Vật liệu càng cứng thì kim lún càng ít và chỉ số Shore D càng gần 100.**\n\n| Thang đo độ cứng | Phương pháp thử nghiệm | Nhóm vật liệu áp dụng | Giá trị tham chiếu phổ biến |\n| :--- | :--- | :--- | :--- |\n| **Mohs (1 – 10)** | Vạch trầy xước (Scratch test) | Đá tự nhiên, đá nung kết, kính, gốm | Marble (3–4), Kính (5,5), Thạch anh (7) |\n| **Janka (lbf / N)** | Ấn bi thép Ø11,28 mm (Indentation) | Gỗ tự nhiên, sàn gỗ, tre ép | Óc chó (1.010 lbf), Sồi trắng (1.360 lbf), Tre ép khối (~3.000 lbf) |\n| **Shore D (0 – 100)** | Đầu kim lò xo ASTM D2240 | Nhựa cứng, [Solid Surface](/chat-lieu/solid-surface/), [Polycarbonate](/chat-lieu/polycarbonate-noi-that/) | PVC cứng (~75–85 D), Polycarbonate (~80 D), Epoxy/Acrylic (~80–85 D) |\n\nNắm vững 3 **thang đo độ cứng vật liệu** giúp kiến trúc sư đối chiếu chính xác phiếu thông số từ nhà sản xuất và tránh so sánh khập khiễng giữa các nhóm vật liệu khác bản chất cơ học.\n",
+  "dataset": {
+    "hardnessScales": {
+      "mohsRange": "1 - 10",
+      "jankaBallDiameterMm": 11.28,
+      "whiteOakJankaLbf": 1360,
+      "strandWovenBambooJankaLbf": "2800 - 3200",
+      "shoreDRange": "0 - 100",
+      "polycarbonateShoreD": 80
+    }
+  },
+  "sources": [
+    {
+      "title": "ASTM D1037 / D143 - Janka Hardness Test for Wood and Engineered Panels",
+      "url": "https://www.astm.org/"
+    },
+    {
+      "title": "ASTM D2240 - Standard Test Method for Rubber Property - Durometer Hardness (Shore D)",
+      "url": "https://www.astm.org/"
+    }
+  ]
+}
