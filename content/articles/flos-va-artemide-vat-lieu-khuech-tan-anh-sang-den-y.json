@@ -1,0 +1,31 @@
+{
+  "title": "Flos và Artemide: Lịch sử vật liệu khuếch tán ánh sáng trong thiết kế đèn Ý",
+  "slug": "flos-va-artemide-vat-lieu-khuech-tan-anh-sang-den-y",
+  "section": "thuong-hieu",
+  "categories": [
+    "thuong-hieu"
+  ],
+  "description": "Khám phá lịch sử vật liệu khuếch tán ánh sáng của Flos và Artemide: từ kén nhựa Cocoon (1960), thủy tinh thổi Murano đến polycarbonate và quang học LED.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Flos (1962) và Artemide (1960) là hai thương hiệu chiếu sáng kiến trúc của Ý đã định hình lịch sử vật liệu khuếch tán ánh sáng hiện đại. Từ kỹ thuật phun nhựa kén Cocoon trên khung thép của anh em nhà Castiglioni đến chao đèn thủy tinh Murano, polycarbonate và quang học LED, cả hai đều dùng vật liệu để kiểm soát độ chói.**\n\nSong hành cùng [Cassina và Vitra](/thuong-hieu/cassina-va-vitra-bao-tang-song-thiet-ke/) ở mảng bàn ghế hay [Kartell với nhựa Polycarbonate](/thuong-hieu/kartell-nhua-polycarbonate-noi-that-cao-cap/), **Flos và Artemide** đã biến **vật liệu khuếch tán ánh sáng** (diffuser) từ chi tiết che bóng đèn đơn thuần thành linh hồn của không gian trong [lịch sử phát triển ngành nội thất](/giai-thich/lich-su-phat-trien-nganh-noi-that/) thế kỷ XX–XXI.\n\n## Flos và cuộc cách mạng màng nhựa kén Cocoon thập niên 1960\n\n**Thành lập năm 1962 tại Merano, Flos đã mua bản quyền vật liệu Cocoon của Mỹ để ứng dụng vào đèn *Taraxacum* và *Viscontea* do anh em Castiglioni thiết kế. Màng PVC lỏng phun trực tiếp lên khung thép xoay tạo lớp vỏ mờ khuếch tán ánh sáng dịu như lụa.**\n\nCơ chế kỹ thuật của vật liệu Cocoon gồm hai lớp: khung dây thép hàn định hình bên trong và lớp sợi polymer phun đan chéo bên ngoài, sau đó phủ thêm lớp bảo vệ chống bụi. Nhờ cấu trúc vi xốp này, ánh sáng từ bóng sợi đốt bên trong được tán xạ đa hướng, triệt tiêu hoàn toàn điểm chói mắt.\n\n## Artemide: Từ thủy tinh thổi Murano đến Polycarbonate và quang học chính xác\n\n**Artemide (thành lập năm 1960 bởi Ernesto Gismondi) kết hợp thủ công truyền thống với polymer công nghiệp. Hãng dùng thủy tinh thổi axit mờ cho đèn *Dioscuri* và *Eclisse*, đồng thời phát triển chao nhựa Polycarbonate và Acrylic (PMMA) cho dòng đèn kỹ thuật.**\n\n| Thương hiệu | Năm thành lập | Vật liệu khuếch tán đặc trưng | Tác phẩm tiêu biểu |\n| :--- | :--- | :--- | :--- |\n| **Flos** | 1962 | Nhựa phun Cocoon, thủy tinh thổi, nhôm ép | *Arco* (1962), *Taraxacum* (1960), *Snoopy* (1967) |\n| **Artemide** | 1960 | Thủy tinh Murano ăn mòn axit, Polycarbonate, Acrylic quang học | *Eclisse* (1965), *Tolomeo* (1987), *Dioscuri* (2000) |\n\n## Kỷ nguyên LED: Vật liệu tán quang kiểm soát độ chói (UGR)\n\n**Khi nguồn sáng chuyển sang chip LED mật độ cao, Flos và Artemide tập trung vào tấm khuếch tán PMMA vi lăng kính và màng silicone quang học nhằm hạ chỉ số chói lóa UGR dưới 19, vừa tán xạ đều vừa giữ hiệu suất truyền quang trên 85%.**\n\nDi sản của **Flos và Artemide** chứng minh rằng chất lượng ánh sáng nội thất không chỉ phụ thuộc vào công suất bóng đèn mà nằm ở cách vật liệu bề mặt dẫn truyền, hấp thụ và làm mềm tia sáng trước khi chạm tới mắt người.\n",
+  "dataset": {
+    "italianLightingDiffusers": {
+      "artemideFounded": 1960,
+      "flosFounded": 1962,
+      "cocoonMaterial": "Sprayed PVC polymer over steel wire frame",
+      "modernLedUgrTarget": "< 19",
+      "opticalTransmissionPercent": "> 85"
+    }
+  },
+  "sources": [
+    {
+      "title": "Flos Official Archive - Heritage & Cocoon Resin Technology",
+      "url": "https://flos.com/"
+    },
+    {
+      "title": "Artemide Official - Lighting Design & Optical Materials",
+      "url": "https://www.artemide.com/"
+    }
+  ]
+}
