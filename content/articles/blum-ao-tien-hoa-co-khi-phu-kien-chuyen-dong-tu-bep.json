@@ -1,0 +1,28 @@
+{
+  "title": "Blum (Áo): Tiến hóa cơ khí phụ kiện chuyển động trong tủ bếp hiện đại",
+  "slug": "blum-ao-tien-hoa-co-khi-phu-kien-chuyen-dong-tu-bep",
+  "section": "thuong-hieu",
+  "categories": [
+    "thuong-hieu"
+  ],
+  "description": "Tìm hiểu lịch sử tiến hóa cơ khí phụ kiện chuyển động tủ bếp của Blum (Áo): từ bản lề bật (1958), giảm chấn BLUMOTION, ray âm TANDEM đến hệ tay nâng AVENTOS.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Blum (thành lập năm 1952 tại Vorarlberg, Áo bởi Julius Blum) là nhà sản xuất phụ kiện chuyển động tủ bếp định hình các chuẩn mực cơ khí hiện đại như bản lề bật âm, ray trượt giảm chấn BLUMOTION và tay nâng cánh tủ trên AVENTOS. Thiết kế cơ khí của Blum giải quyết bài toán đóng mở êm ái và chịu tải 40–70 kg.**\n\nTrong [lịch sử phát triển ngành nội thất](/giai-thich/lich-su-phat-trien-nganh-noi-that/), tủ bếp hiện đại không chỉ phụ thuộc vào cốt ván hay đường nẹp cạnh chống [bong tách lớp (Delamination)](/giai-thich/bong-tach-lop-delamination-canh-dan-pur-eva/) mà còn nằm ở độ bền của hệ cơ khí bên trong. **Blum** đã biến những chi tiết thép ẩn sau cánh tủ thành hệ truyền động chính xác với vòng đời kiểm định lên tới 100.000–200.000 chu kỳ đóng mở.\n\n## Từ bản lề bật 1958 đến công nghệ giảm chấn BLUMOTION\n\n**Năm 1958, Blum ra mắt mẫu bản lề bật cho phép giấu khớp nối vào thùng tủ và chỉnh 3 chiều (trái-phải, lên-xuống, ra-vào). Đến năm 2001, công nghệ giảm chấn thủy lực BLUMOTION tích hợp giúp cánh tủ tự hãm êm trước khi đóng khít.**\n\nTrước khi **Blum** phổ biến hệ bản lề CLIP top (tháo lắp nhanh không cần tua-vít), thợ mộc phải dùng bản lề lá lộ ngoài, rất khó cân chỉnh khe hở cánh tủ đều đặn. Việc tích hợp piston giảm chấn thủy lực trực tiếp vào chén bản lề Ø35 mm giúp triệt tiêu lực va đập lên cạnh gỗ, giảm tiếng ồn và kéo dài tuổi thọ mối bắt vít.\n\n## Hệ ray trượt ngăn kéo: Từ TANDEM đến LEGRABOX thành hộp siêu mỏng\n\n**Hệ ray trượt âm TANDEM và ray hộp TANDEMBOX/LEGRABOX của Blum chuyển tải trọng ngăn kéo từ ray bánh xe nhựa truyền thống sang hệ con lăn thanh trượt thép đồng bộ, cho phép kéo toàn phần (full extension) với tải trọng 30–70 kg mà không bị xệ cánh.**\n\n| Dòng phụ kiện Blum | Năm / Giai đoạn | Cơ cấu kỹ thuật cốt lõi | Tải trọng / Chu kỳ kiểm định |\n| :--- | :--- | :--- | :--- |\n| **CLIP top BLUMOTION** | 2001+ | Bản lề bật Ø35 mm tích hợp giảm chấn thủy lực | ~200.000 lần đóng mở cánh tủ |\n| **TANDEM / MOVENTO** | 1990s–2010s | Ray âm giảm chấn trượt con lăn đồng bộ | 30 – 70 kg/ngăn kéo (~100.000 chu kỳ) |\n| **LEGRABOX** | 2014+ | Ray hộp thành [thép sơn tĩnh điện](/chat-lieu/thep-son-tinh-dien-noi-that/) mỏng 12,8 mm | 40 – 70 kg, chỉnh 3D tích hợp |\n| **AVENTOS** | 2005+ | Tay nâng cánh tủ trên dùng lò xo cơ khí cân bằng | Dừng tại mọi vị trí (variable stop) |\n\n## Tay nâng AVENTOS và công nghệ chuyển động điện SERVO-DRIVE\n\n**Hệ tay nâng AVENTOS của Blum dùng cơ cấu lò xo nén kết hợp bộ giảm chấn hai chiều, giúp cánh tủ bếp trên nặng 18–20 kg dừng tại mọi góc mở. Kết hợp cùng SERVO-DRIVE hoặc TIP-ON, người dùng chỉ cần chạm nhẹ để mở cánh tủ không tay nắm.**\n\nKhi lắp đặt **phụ kiện chuyển động tủ bếp** Blum tại công trình, xưởng mộc cần tuân thủ chính xác sơ đồ khoan lỗ Ø35 mm, chọn đúng lực nâng (power factor) theo trọng lượng và chiều cao cánh, đồng thời dùng vít gỗ chuẩn chiều dài để tránh xé cốt ván.\n",
+  "dataset": {
+    "blumHardware": {
+      "foundedYear": 1952,
+      "concealedHingeYear": 1958,
+      "blumotionYear": 2001,
+      "hingeCupDiameterMm": 35,
+      "hingeTestCycles": 200000,
+      "drawerLoadCapacityKg": "30 - 70"
+    }
+  },
+  "sources": [
+    {
+      "title": "Julius Blum GmbH - Corporate History & Motion Technologies",
+      "url": "https://www.blum.com/"
+    }
+  ]
+}
