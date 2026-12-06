@@ -1,0 +1,31 @@
+{
+  "title": "Giải mã chỉ số chống mài mòn AC1 đến AC6 (EN 13329) trên sàn gỗ",
+  "slug": "chi-so-chong-mai-mon-ac1-den-ac6-en-13329",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải mã chỉ số chống mài mòn AC1 đến AC6 (Abrasion Class) theo chuẩn EN 13329 qua phép thử Taber: chọn đúng sàn gỗ công nghiệp AC3, AC4, AC5 cho nhà ở và thương mại.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Chỉ số chống mài mòn AC1 đến AC6 (Abrasion Class) theo tiêu chuẩn châu Âu EN 13329 đo lường độ bền lớp phủ bề mặt sàn gỗ công nghiệp trước tác động ma sát. Cấp độ AC được xác định bằng phép thử bánh xe nhám Taber (Taber Abraser) tính theo số vòng quay cho tới khi lớp họa tiết bắt đầu bị mòn.**\n\nKhi chọn mua [các loại sàn gỗ phổ biến](/chat-lieu/cac-loai-san-go-pho-bien/) như sàn gỗ công nghiệp HDF (từ các thương hiệu như [Pergo](/thuong-hieu/pergo/)), nhiều người nhầm tưởng chỉ số AC phản ánh độ chịu nước hoặc độ cứng chống va đập. Thực tế, **chỉ số chống mài mòn AC1 đến AC6** chỉ đánh giá lớp màng oxit nhôm (Overlay) trên cùng, hoàn toàn tách biệt với độ trương nở cốt gỗ hay [thang đo độ cứng vật liệu](/giai-thich/thang-do-do-cung-vat-lieu-mohs-janka-shore-d/).\n\n## Cơ chế phép thử Taber theo chuẩn EN 13329\n\n**Trong phép thử EN 13329, mẫu sàn gỗ được gắn trên bàn xoay dưới hai bánh xe giấy nhám tiêu chuẩn (S-42) có tải trọng cố định. Số vòng quay cho đến khi xuất hiện điểm mòn đầu tiên (Initial Wear Point – IP) trên lớp giấy vân gỗ sẽ quyết định phân hạng từ AC1 đến AC6.**\n\nKhả năng chịu vòng quay của sàn gỗ công nghiệp phụ thuộc vào mật độ hạt corundum ($Al_2O_3$) phủ trong lớp giấy Overlay bảo vệ. Chỉ số AC càng cao thì lớp phủ càng khó bị mờ xước bởi bụi cát dưới đế giày hay bánh xe ghế văn phòng.\n\n## Bảng phân cấp AC1 đến AC6 và ứng dụng thực tế\n\n**Theo EN 13329, cấp AC1–AC2 chỉ phù hợp phòng ít đi lại, AC3 (≥ 2.000 vòng) dành cho nhà ở thông thường, AC4 (≥ 4.000 vòng) dùng cho nhà ở mật độ cao và văn phòng nhỏ, còn AC5–AC6 (≥ 6.000–8.500 vòng) dành cho trung tâm thương mại và sân bay.**\n\n| Chỉ số AC | Số vòng quay Taber (IP) | Cấp sử dụng (EN 13329) | Không gian ứng dụng khuyến nghị |\n| :--- | :--- | :--- | :--- |\n| **AC1** | ≥ 900 vòng | Class 21 (Dân dụng nhẹ) | Phòng ngủ ít đi lại, tủ âm tường |\n| **AC2** | ≥ 1.800 vòng | Class 22 (Dân dụng trung bình) | Phòng khách gia đình ít người, phòng làm việc tại nhà |\n| **AC3** | ≥ 2.000 vòng | Class 23 / 31 (Dân dụng cao / Thương mại nhẹ) | Toàn bộ căn hộ, phòng khách, phòng ngủ, văn phòng nhỏ |\n| **AC4** | ≥ 4.000 vòng | Class 32 (Thương mại trung bình) | Nhà ở có thú cưng, cửa hàng bán lẻ, quán cà phê, văn phòng |\n| **AC5** | ≥ 6.000 vòng | Class 33 (Thương mại nặng) | Trung tâm thương mại, sảnh khách sạn, hành lang công cộng |\n| **AC6** | ≥ 8.500 vòng | Class 34 (Công nghiệp / Công cộng đặc biệt) | Sân bay, nhà ga, showroom ô tô mật độ cực cao |\n\n## 2 hiểu lầm phổ biến khi chọn sàn theo chỉ số AC\n\n**Chỉ số chống mài mòn AC1 đến AC6 không đo khả năng chịu nước hay độ bền cốt gỗ HDF. Một tấm sàn đạt chuẩn AC5 nhưng cốt gỗ tỷ trọng thấp vẫn bị phồng rộp khi ngập nước, đồng thời bề mặt AC5–AC6 có thể hơi đục nhẹ nếu hạt oxit nhôm quá dày.**\n\nDo đó, khi nghiệm thu sàn gỗ công nghiệp hoặc [sàn gỗ kỹ thuật](/chat-lieu/san-go-ky-thuat/), bên cạnh cấp AC4–AC5, chủ đầu tư cần kiểm tra đồng thời thông số cốt HDF (tỷ trọng > 850 kg/m³), độ trương nở sau 24 giờ ngâm nước (< 8–12%) và khả năng chống va đập (IC1–IC3).\n",
+  "dataset": {
+    "abrasionClass": {
+      "standard": "EN 13329",
+      "ac3MinCycles": 2000,
+      "ac4MinCycles": 4000,
+      "ac5MinCycles": 6000,
+      "ac6MinCycles": 8500
+    }
+  },
+  "sources": [
+    {
+      "title": "EN 13329: Laminate floor coverings - Elements with a surface layer based on aminoplastic thermosetting resins",
+      "url": "https://standards.iteh.ai/"
+    },
+    {
+      "title": "EPLF (European Producers of Laminate Flooring) - Abrasion Class Guidelines",
+      "url": "https://www.eplf.com/"
+    }
+  ]
+}
