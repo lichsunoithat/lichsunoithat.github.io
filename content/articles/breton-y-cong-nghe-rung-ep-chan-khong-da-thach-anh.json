@@ -1,0 +1,28 @@
+{
+  "title": "Breton (Ý): Công nghệ rung ép chân không định hình ngành đá thạch anh",
+  "slug": "breton-y-cong-nghe-rung-ep-chan-khong-da-thach-anh",
+  "section": "thuong-hieu",
+  "categories": [
+    "thuong-hieu"
+  ],
+  "description": "Tìm hiểu hãng máy Breton (Ý) và công nghệ rung ép chân không Vibrocompression (Bretonstone) định hình ngành đá thạch anh nhân tạo 90% cốt liệu trên toàn cầu.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Breton (thành lập năm 1963 tại Treviso, Ý bởi Marcello Toncelli) là tập đoàn cơ khí chế tạo dây chuyền sản xuất đá nhân tạo quy mô lớn của thế giới. Bằng sáng chế công nghệ rung ép chân không Vibrocompression (Bretonstone) của Breton đã cho phép nén 90–93% cốt liệu thạch anh với 7–10% nhựa polyester thành tấm đá đặc chắc không lỗ rỗng.**\n\nNếu [Cosentino](/thuong-hieu/cosentino-lich-su-da-nung-ket-va-vat-lieu-be-mat-khoang/) hay Vicostone là những thương hiệu đưa [đá thạch anh nhân tạo 90% cốt liệu](/chat-lieu/da-thach-anh-nhan-tao-engineered-quartz-cau-truc-90-cot-lieu/) ra thị trường tiêu dùng, thì **Breton** chính là người đứng sau dây chuyền máy móc tạo ra cấu trúc vật lý của loại đá này. Sự ra đời của **công nghệ rung ép chân không** đã khắc phục triệt để nhược điểm rỗ khí của đá đúc thông thường.\n\n## Cơ chế 3 tác động của công nghệ rung ép chân không Bretonstone\n\n**Công nghệ rung ép chân không Vibrocompression của Breton kết hợp đồng thời 3 tác động trong một chu kỳ ép: hút chân không sâu loại bỏ bọt khí, rung tần số cao giúp hạt thạch anh sắp xếp khít khao, và nén thủy lực áp suất lớn.**\n\nNhờ cơ chế 3 trong 1 này, dây chuyền **Breton** chỉ cần dùng tỷ lệ nhựa kết dính (polyester resin) rất thấp (7–10%) mà vẫn liên kết chặt chẽ 90–93% cốt liệu khoáng:\n\n1. **Hút chân không (Vacuum):** Buồng ép rút toàn bộ không khí ra khỏi hỗn hợp bột đá – nhựa đang ẩm, triệt tiêu các túi khí siêu nhỏ gây [ố vàng và thấm nước bề mặt đá](/giai-thich/o-vang-tham-nuoc-an-mon-axit-etching-be-mat-da/).\n2. **Rung động tần số cao (Vibro):** Năng lượng rung làm các hạt thạch anh lớn nhỏ đan xen vào khoảng trống của nhau (packing density tối đa).\n3. **Nén ép thủy lực (Compression):** Lực ép hàng trăm tấn nén chặt khối vữa, đẩy lượng nhựa dư lên bề mặt để sau đó mài phẳng và gia nhiệt đóng rắn ở 90–110°C.\n\n## Thông số kỹ thuật của tấm đá sản xuất trên dây chuyền Breton\n\n**Tấm đá thạch anh nhân tạo sản xuất bằng công nghệ rung ép chân không Breton đạt độ hút nước dưới 0,05%, độ cứng 7/10 trên thang Mohs và cường độ uốn đạt 45–60 MPa. Những chỉ số này vượt trội so với đá cẩm thạch tự nhiên.**\n\n| Chỉ tiêu kỹ thuật | Đá thạch anh công nghệ Breton | Đá Marble tự nhiên |\n| :--- | :--- | :--- |\n| **Tỷ lệ cốt liệu khoáng** | 90 – 93% thạch anh + 7–10% resin | 100% canxi cacbonat tự nhiên |\n| **Độ hút nước (ASTM C97)** | < 0,05% (gần như không thấm) | 0,2 – 0,6% (cần phủ chống thấm định kỳ) |\n| **Độ cứng Mohs** | ~7,0 (chống trầy dao kéo bếp tốt) | 3,0 – 4,0 (dễ xước, ăn mòn axit) |\n| **Cường độ uốn** | 45 – 60 MPa | 10 – 20 MPa |\n\n## Sự chuyển dịch sang dây chuyền Bio-Resin và đá không silica\n\n**Trong những năm gần đây, Breton nâng cấp công nghệ rung ép chân không để tương thích với nhựa sinh học (Bio-resin) và cốt liệu tái chế không chứa silica tinh thể, giúp nhà máy đối tác đáp ứng quy định an toàn lao động tại Úc, Mỹ và châu Âu.**\n\nSự tiến hóa của dây chuyền **Breton** cũng là nền tảng để các dòng [đá nhân tạo không chứa silica](/chat-lieu/da-nhan-tao-khong-chua-silica-xenolith/) đạt được độ đặc chắc và độ bóng tương đương đá thạch anh truyền thống.\n",
+  "dataset": {
+    "bretonVibrocompression": {
+      "foundedYear": 1963,
+      "aggregateRatioPercent": "90 - 93",
+      "resinRatioPercent": "7 - 10",
+      "curingTempC": "90 - 110",
+      "waterAbsorptionPercent": "< 0.05",
+      "mohsHardness": 7
+    }
+  },
+  "sources": [
+    {
+      "title": "Breton S.p.A. - Bretonstone Vibrocompression Technology",
+      "url": "https://www.breton.it/"
+    }
+  ]
+}
