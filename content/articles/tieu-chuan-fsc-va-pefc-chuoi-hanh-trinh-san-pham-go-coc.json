@@ -1,0 +1,35 @@
+{
+  "title": "Tiêu chuẩn FSC và PEFC: Chuỗi hành trình sản phẩm gỗ (CoC)",
+  "slug": "tieu-chuan-fsc-va-pefc-chuoi-hanh-trinh-san-pham-go-coc",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải thích tiêu chuẩn FSC và PEFC cùng chứng nhận chuỗi hành trình sản phẩm gỗ CoC (Chain of Custody): phân loại nhãn FSC 100%, Mix, Recycled và cách tra cứu.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Tiêu chuẩn FSC và PEFC là hai hệ thống chứng nhận quản lý rừng bền vững quy mô toàn cầu, còn chuỗi hành trình sản phẩm gỗ (CoC – Chain of Custody) là cơ chế truy xuất nguồn gốc gỗ qua từng khâu khai thác, xẻ sấy, sản xuất ván và gia công nội thất. Sản phẩm chỉ được gắn nhãn hợp lệ khi mọi mắt xích đều giữ chứng chỉ CoC.**\n\nKhi thực hiện các dự án đạt chứng chỉ công trình xanh (LEED, LOTUS) hoặc xuất khẩu đồ gỗ sang châu Âu (quy định chống phá rừng EUDR), hồ sơ **tiêu chuẩn FSC và PEFC** là yêu cầu bắt buộc. Tuy nhiên, nhiều đơn vị thi công vẫn hiểu nhầm rằng chỉ cần mua gỗ nguyên liệu có chứng nhận là thành phẩm tự động đạt chuẩn **chuỗi hành trình sản phẩm gỗ (CoC)**.\n\n## Phân biệt chứng nhận quản lý rừng (FM) và chuỗi hành trình sản phẩm (CoC)\n\n**Chứng nhận Quản lý rừng (FM) cấp cho chủ rừng hoặc lâm trường khai thác đúng quy chuẩn sinh thái, xã hội. Chứng nhận Chuỗi hành trình sản phẩm (CoC) cấp cho nhà máy xẻ, xưởng ván ép và đơn vị thương mại nhằm ngăn gỗ lậu trà trộn vào dây chuyền.**\n\nNếu một xưởng mộc nhập [ván plywood hoặc MDF](/chat-lieu/chon-plywood-mdf-hay-hdf-lam-van-nen-phu-veneer/) đạt chuẩn FSC nhưng bản thân xưởng đó không được đánh giá và cấp mã số CoC riêng, xưởng sẽ không được phép xuất hóa đơn hay dán nhãn FSC lên tủ bàn thành phẩm giao cho chủ đầu tư.\n\n## So sánh tiêu chuẩn FSC và PEFC cùng 3 nhóm nhãn phổ biến\n\n**FSC là tổ chức phi chính phủ độc lập có bộ tiêu chuẩn đồng bộ toàn cầu, còn PEFC công nhận các hệ thống chứng chỉ rừng quốc gia. Cả hai đều chia nhãn thành nhóm nguyên chất, hỗn hợp (Mix) và tái chế.**\n\n| Tiêu chí so sánh | Tiêu chuẩn FSC | Tiêu chuẩn PEFC |\n| :--- | :--- | :--- |\n| **Bản chất tổ chức** | Hội đồng Quản trị Rừng (thành lập 1993, trụ sở Đức) | Liên minh công nhận chứng chỉ rừng quốc gia (thành lập 1999, Thụy Sĩ) |\n| **Nhóm nhãn sản phẩm** | **FSC 100%**, **FSC Mix**, **FSC Recycled** | **PEFC Certified**, **PEFC Recycled** |\n| **Độ phổ biến trong nội thất** | Rất cao tại dự án LEED, IKEA, các hãng laminate châu Âu | Phổ biến mạnh ở gỗ xẻ xây dựng, giấy và ván châu Âu |\n| **Yêu cầu tách biệt kho** | Bắt buộc tách lô hoặc kiểm soát hệ thống tín dụng (Credit/Percentage) | Bắt buộc tách biệt vật lý hoặc theo dõi tỷ lệ phần trăm |\n\nTrong ngành vật liệu hoàn thiện, nhiều [thương hiệu tấm laminate HPL quốc tế](/thuong-hieu/thuong-hieu-tam-laminate-hpl-quoc-te/) sử dụng giấy kraft đạt chuẩn FSC/PEFC để đáp ứng đồng thời tiêu chí nguồn gốc rừng và [chứng nhận Global GreenTag Level A](/giai-thich/chung-nhan-global-greentag-level-a-la-gi/).\n\n## Cách kiểm tra mã chứng nhận CoC hợp lệ khi nghiệm thu dự án\n\n**Để xác minh tiêu chuẩn FSC và PEFC thật, chủ đầu tư cần kiểm tra mã chứng chỉ dạng FSC-CXXXXXX hoặc mã PEFC trên hóa đơn bán hàng, sau đó tra cứu trạng thái hiệu lực và phạm vi sản phẩm trên cổng dữ liệu công khai.**\n\nLưu ý không chấp nhận các tờ chứng chỉ PDF chỉ ghi chung tên nhà máy sản xuất ván ban đầu nếu đơn vị trực tiếp ký hợp đồng gia công và xuất hóa đơn không có mã CoC hợp lệ nằm trong chuỗi cung ứng.\n",
+  "dataset": {
+    "forestCertification": {
+      "fscFoundedYear": 1993,
+      "pefcFoundedYear": 1999,
+      "fscLabels": [
+        "FSC 100%",
+        "FSC Mix",
+        "FSC Recycled"
+      ],
+      "fscCodeFormat": "FSC-CXXXXXX",
+      "cocRequirement": "Every link in supply chain must hold valid CoC certificate"
+    }
+  },
+  "sources": [
+    {
+      "title": "FSC (Forest Stewardship Council) - Chain of Custody Certification (FSC-STD-40-004)",
+      "url": "https://fsc.org/"
+    },
+    {
+      "title": "PEFC (Programme for the Endorsement of Forest Certification) - Chain of Custody Standard",
+      "url": "https://pefc.org/"
+    }
+  ]
+}
