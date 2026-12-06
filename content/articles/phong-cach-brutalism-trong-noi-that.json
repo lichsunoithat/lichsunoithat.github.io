@@ -1,0 +1,27 @@
+{
+  "title": "Phong cách Brutalism trong nội thất: Vẻ đẹp nguyên bản của bê tông thô",
+  "slug": "phong-cach-brutalism-trong-noi-that",
+  "section": "phong-cach",
+  "categories": [
+    "phong-cach"
+  ],
+  "description": "Khám phá phong cách Brutalism trong nội thất: nguồn gốc Béton Brut (Le Corbusier), vật liệu bê tông trần, thép thô, xử lý chống bụi, tiêu âm và cân bằng ánh sáng.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Phong cách Brutalism trong nội thất bắt nguồn từ thuật ngữ tiếng Pháp \"Béton Brut\" (bê tông thô) của kiến trúc sư Le Corbusier thập niên 1950. Đặc trưng cốt lõi là phô diễn trực tiếp kết cấu chịu lực, bề mặt bê tông để mộc giữ nguyên dấu ván khuôn, khối hình học nặng và sự chân thực vật liệu.**\n\nTrong [lịch sử phát triển ngành kiến trúc](/giai-thich/lich-su-phat-trien-nganh-kien-truc/), **phong cách Brutalism** thường bị nhầm lẫn với [phong cách Industrial](/phong-cach/phong-cach-industrial/) hoặc [phong cách Minimalism](/phong-cach/phong-cach-minimalism/) do cùng sử dụng tông màu xám trung tính. Tuy nhiên, nếu Industrial tôn vinh vẻ đẹp nhà xưởng cơ khí (đường ống lộ thiên, gạch thô) thì Brutalism tập trung vào tính nguyên khối đồ sộ và bề mặt khoáng thô ráp không che đậy.\n\n## Nguồn gốc Béton Brut và triết lý chân thực vật liệu\n\n**Thuật ngữ Brutalism không xuất phát từ chữ \"brutal\" (tàn bạo) mà từ \"Béton Brut\" – loại bê tông đổ tại chỗ giữ nguyên vết hằn thớ gỗ của cốp-pha sau khi tháo dỡ. Triết lý cốt lõi của phong cách này là không sơn bả, không ốp phủ giả tạo để che giấu bản chất kết cấu.**\n\nKhi chuyển dịch vào không gian nội thất nhà ở, **phong cách Brutalism** thể hiện qua các mảng trần dầm bê tông lộ thiên, đảo bếp đúc nguyên khối hoặc cầu thang bê tông trần kết hợp tay vịn thép đen.\n\n## Bảng vật liệu đặc trưng và cách cân bằng nhiệt độ thị giác\n\n**Bên cạnh bê tông trần và microcement xám, phong cách Brutalism sử dụng gỗ thô (gỗ sồi xẻ mộc, gỗ cháy Shou Sugi Ban), đá granite băm mặt, thép đen và vải dệt thô (linen, bouclé) để giảm cảm giác lạnh lẽo và nặng nề của khối bê tông.**\n\n| Nhóm vật liệu Brutalism | Vai trò trong không gian | Lưu ý kỹ thuật khi thi công |\n| :--- | :--- | :--- |\n| **Bê tông trần / [Microcement](/chat-lieu/microcement-noi-that/)** | Tường, trần, đảo bếp nguyên khối | Bắt buộc phủ sealer chống bụi phấn và chống thấm dầu mỡ |\n| **Gỗ tự nhiên để mộc** | Bàn ăn, hệ tủ, ghế tựa | Giữ mắt gỗ và thớ sần, hoàn thiện bằng dầu lau mờ (< 10 GU) |\n| **Thép đen / Đồng thau xước** | Khung cửa, cầu thang, chân bàn | Xử lý chống gỉ bằng sáp ong hoặc sơn mờ tĩnh điện |\n| **Vải dệt dày & Da thuộc** | Sofa, thảm trải sàn, rèm | Tạo độ tương phản xúc giác mềm mại và hỗ trợ hút âm |\n\n## Bài toán kỹ thuật: Chống bụi bê tông, tiêu âm và chiếu sáng\n\n**Không gian theo phong cách Brutalism rất dễ gặp hiện tượng vang âm (echo) do bề mặt bê tông, đá và kính phản xạ âm thanh mạnh. Giải pháp kỹ thuật là kết hợp trần hoặc vách tiêu âm ẩn, thảm len dày và hệ đèn chiếu sáng rọi điểm (accent lighting) tôn lên kết cấu sần của tường.**\n\nĐồng thời, để tường bê tông trần không bị rụng bụi cát mịn trong quá trình sinh hoạt, cần xử lý bề mặt bằng lớp lót thẩm thấu gốc silicate (lithium silicate densifier) giúp đóng rắn bề mặt mà vẫn giữ nguyên độ mờ tự nhiên. Tham khảo thêm cơ chế xử lý âm học trong bài [nguyên lý tiêu âm và cách âm (NRC & STC)](/giai-thich/nguyen-ly-tieu-am-va-cach-am-he-so-nrc-stc/).\n",
+  "dataset": {
+    "brutalismInterior": {
+      "originTerm": "Béton Brut (Raw Concrete)",
+      "originDecade": "1950s",
+      "pioneer": "Le Corbusier",
+      "recommendedSheenGu": "< 10",
+      "concreteDustSealer": "Lithium silicate densifier / matte PU sealer"
+    }
+  },
+  "sources": [
+    {
+      "title": "RIBA - Brutalism Architecture & Interior Principles",
+      "url": "https://www.architecture.com/"
+    }
+  ]
+}
