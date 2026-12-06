@@ -1,0 +1,32 @@
+{
+  "title": "Chỉ số VOC trong vật liệu nội thất và quy chuẩn chất lượng không khí",
+  "slug": "chi-so-voc-trong-vat-lieu-noi-that",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải thích chỉ số VOC trong vật liệu nội thất (TVOC, Formaldehyde), nguồn phát thải từ sơn, keo, ván gỗ và các quy chuẩn không khí CDPH, GREENGUARD, WHO.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Chỉ số VOC trong vật liệu nội thất đo lường lượng hợp chất hữu cơ dễ bay hơi (như formaldehyde, benzen, toluene, xylene) thoát ra từ sơn phủ, keo dán và ván gỗ công nghiệp ở nhiệt độ phòng. Kiểm soát TVOC dưới 0,5 mg/m³ là điều kiện cốt lõi để đảm bảo chất lượng không khí trong nhà (IAQ).**\n\nTrong các công trình nhà ở, văn phòng và trường học, **chỉ số VOC trong vật liệu nội thất** thường cao gấp 2–5 lần so với không khí ngoài trời trong những tháng đầu sau bàn giao. Việc hiểu đúng đơn vị đo ($g/L$ cho chất lỏng và $\\mu g/m^3$ cho không khí phòng) giúp chủ đầu tư tránh nhầm lẫn khi đọc phiếu kiểm định.\n\n## Bản chất chỉ số VOC và 3 nguồn phát thải chính trong nội thất\n\n**VOC (Volatile Organic Compounds) là nhóm hóa chất có áp suất hơi cao nên dễ bay hơi ở nhiệt độ phòng 20–30°C. Trong nội thất, hơn 80% lượng VOC phát sinh từ 3 nguồn chính: sơn phủ dung môi, keo dán công nghiệp và ván gỗ ép dùng nhựa UF.**\n\nCụ thể, các nhóm vật liệu phát thải mạnh gồm:\n\n- **Hệ sơn và chất phủ bề mặt:** Sơn dầu alkyd và sơn PU dung môi phát thải 300–600 g/L VOC trong quá trình khô, cao hơn rất nhiều so với [sơn gốc nước](/giai-thich/son-goc-nuoc-va-son-goc-dau/) (< 50 g/L).\n- **Ván gỗ công nghiệp (MDF, HDF, Ván dăm):** Keo Urea-Formaldehyde (UF) tiếp tục giải phóng khí formaldehyde trong nhiều năm nếu không đạt [tiêu chuẩn formaldehyde E0, E1 và CARB P2](/giai-thich/hieu-dung-tieu-chuan-formaldehyde-e0-e1-carb-p2/).\n- **Keo dán sàn, keo silicone và thảm trải sàn:** Keo con chó (neoprene dung môi) dán laminate hoặc thảm dùng đế cao su tổng hợp thường gây mùi hắc kéo dài nếu thiếu thông gió.\n\n## Phân biệt đơn vị đo VOC (g/L) và phát thải không khí (mg/m³)\n\n**Thông số VOC trên thùng sơn được tính theo hàm lượng dung môi bay hơi trong chất lỏng (g/L), còn quy chuẩn chất lượng không khí trong nhà đo nồng độ khí tích tụ trong buồng thử nghiệm (mg/m³ hoặc µg/m³) sau 14 ngày theo chuẩn CDPH v1.2.**\n\n| Quy chuẩn / Chứng nhận | Phạm vi áp dụng | Ngưỡng giới hạn tiêu biểu | Ý nghĩa thực tế |\n| :--- | :--- | :--- | :--- |\n| **GREENGUARD Gold** | Nội thất văn phòng, trường học, y tế | TVOC $\\le 0,22\\text{ mg/m}^3$; Formaldehyde $\\le 9\\text{ }\\mu\\text{g/m}^3$ | An toàn cho nhóm nhạy cảm (trẻ em, người bệnh) |\n| **CDPH Standard Method v1.2** | Vật liệu xây dựng & nội thất (Mỹ) | Giới hạn riêng 35 hợp chất VOC sau 14 ngày | Tiêu chuẩn tham chiếu chính của hệ thống công trình xanh LEED |\n| **AgBB (Đức) / EMICODE EC1** | Vật liệu sàn, keo dán, vữa | TVOC sau 28 ngày $\\le 1,0\\text{ mg/m}^3$ (EC1 Plus $\\le 60\\text{ }\\mu\\text{g/m}^3$) | Kiểm soát phát thải dài hạn cho keo dán và sàn |\n| **WHO Indoor Air Quality** | Chất lượng không khí phòng ở | Formaldehyde $\\le 0,1\\text{ mg/m}^3$ (trung bình 30 phút) | Ngưỡng bảo vệ sức khỏe hô hấp khuyến nghị toàn cầu |\n\nTại thị trường châu Á – Thái Bình Dương, chứng nhận [Global GreenTag Level A](/giai-thich/chung-nhan-global-greentag-level-a-la-gi/) cũng tích hợp kiểm định phát thải VOC nghiêm ngặt cho vật liệu hoàn thiện.\n\n## Giải pháp giảm chỉ số VOC khi thiết kế và thi công nội thất\n\n**Để giảm chỉ số VOC trong vật liệu nội thất, cần ưu tiên ván cốt chuẩn E0/CARB P2 dán kín 4 cạnh, chuyển sang sơn gốc nước hoặc tấm phủ nhựa không dung môi như tấm PET, đồng thời thông gió cưỡng bức tối thiểu 7–14 ngày trước khi dọn vào ở.**\n\nBên cạnh việc chọn vật liệu, giai đoạn vận hành ban đầu đóng vai trò quyết định: nhiệt độ phòng cao (trên 30°C) và độ ẩm cao làm tăng tốc độ giải phóng VOC từ gỗ công nghiệp, do đó việc bật thông gió liên tục kết hợp hút ẩm sẽ rút ngắn đáng kể thời gian \"xả khí\" (off-gassing) của công trình mới.\n",
+  "dataset": {
+    "vocStandards": {
+      "greenguardGoldTvocMaxMgM3": 0.22,
+      "greenguardGoldFormaldehydeMaxUgM3": 9,
+      "whoFormaldehydeMaxMgM3": 0.1,
+      "waterBasedPaintVocMaxGL": 50,
+      "solventBasedPaintVocGL": "300 - 600",
+      "flushOutVentilationDays": "7 - 14"
+    }
+  },
+  "sources": [
+    {
+      "title": "CDPH Standard Method v1.2 - Testing and Evaluation of Volatile Organic Chemical Emissions from Indoor Sources",
+      "url": "https://www.cdph.ca.gov/"
+    },
+    {
+      "title": "WHO Guidelines for Indoor Air Quality: Selected Pollutants",
+      "url": "https://www.who.int/"
+    }
+  ]
+}
