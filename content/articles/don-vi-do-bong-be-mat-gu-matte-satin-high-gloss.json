@@ -1,0 +1,32 @@
+{
+  "title": "Giải mã đơn vị độ bóng bề mặt (GU): Matte, Satin và High-Gloss",
+  "slug": "don-vi-do-bong-be-mat-gu-matte-satin-high-gloss",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải mã đơn vị độ bóng bề mặt GU (Gloss Units) theo chuẩn ISO 2813 / ASTM D523: phân biệt Matte, Satin, Semi-Gloss và High-Gloss khi chọn sơn, acrylic.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Đơn vị độ bóng bề mặt GU (Gloss Units) đo lường tỷ lệ ánh sáng phản xạ gương từ bề mặt vật liệu so với tấm kính đen chuẩn có giá trị quy ước 100 GU. Dựa vào chỉ số GU (đo ở góc 60° theo ISO 2813), bề mặt nội thất được chia thành Matte, Satin, Semi-Gloss và High-Gloss.**\n\nTrong bản vẽ chỉ định vật liệu, cùng một tên gọi \"mờ\" hay \"bóng\" nhưng mỗi hãng sơn, [tấm laminate HPL](/chat-lieu/tam-laminate-hpl/) hay [tấm acrylic nội thất](/chat-lieu/tam-acrylic-noi-that/) lại có độ phản chiếu khác nhau. Nắm vững **đơn vị độ bóng bề mặt** GU giúp kiến trúc sư và xưởng mộc kiểm soát đồng bộ độ bóng giữa các lô vật liệu khác nhau.\n\n## Cách đo đơn vị độ bóng bề mặt (GU) theo chuẩn ISO 2813\n\n**Máy đo độ bóng chiếu chùm sáng chuẩn vào bề mặt ở góc xác định và đo cường độ ánh sáng phản xạ đối xứng. Theo chuẩn ISO 2813 và ASTM D523, góc 60° dùng đo phổ thông, góc 85° cho bề mặt siêu mờ (< 10 GU) và góc 20° cho siêu bóng (> 70 GU).**\n\nViệc đọc đúng góc đo rất quan trọng khi kiểm tra phiếu thông số kỹ thuật (TDS) của [sơn gốc nước hoặc sơn gốc dầu](/giai-thich/son-goc-nuoc-va-son-goc-dau/): một màng sơn có chỉ số 5 GU ở góc 60° sẽ cho cảm giác mờ lì hoàn toàn, không hắt sáng đèn trần.\n\n## Phân loại các mức độ bóng: Matte, Satin, Semi-Gloss và High-Gloss\n\n**Theo thang đo ở góc 60°, bề mặt Matte (mờ) nằm trong khoảng 0–15 GU, Satin (mờ lụa) từ 15–35 GU, Semi-Gloss (bán bóng) từ 35–70 GU và High-Gloss (bóng gương) đạt trên 70–95 GU. Chỉ số GU càng cao thì khả năng phản chiếu hình ảnh càng sắc nét.**\n\n| Phân loại bề mặt | Dải chỉ số (60° GU) | Đặc tính thị giác & xúc giác | Ứng dụng nội thất phù hợp |\n| :--- | :--- | :--- | :--- |\n| **Super Matte (Siêu mờ)** | < 5 GU | Không phản chiếu đèn, mịn mượt | Cánh tủ bếp [tấm PET](/chat-lieu/tam-pet/), không gian [phong cách Minimalism](/phong-cach/phong-cach-minimalism/) |\n| **Matte (Mờ)** | 5 – 15 GU | Tán xạ ánh sáng dịu, che khuyết điểm nền tốt | Tường sơn nước, ván melamine, laminate mờ |\n| **Satin / Eggshell (Mờ lụa)** | 15 – 35 GU | Ánh lụa nhẹ, dễ lau chùi hơn bề mặt mờ | Cửa gỗ thông phòng, tủ áo, tay vịn |\n| **Semi-Gloss (Bán bóng)** | 35 – 70 GU | Phản xạ rõ bóng đèn, màng sơn đanh | Khung cửa, len chân tường, đồ gỗ chịu lau rửa |\n| **High-Gloss (Bóng gương)** | > 70 – 95 GU | Soi gương rõ nét, khuếch đại ánh sáng | Cánh tủ bếp Acrylic, sơn PU bóng gương |\n\n## Nguyên tắc chọn chỉ số GU để tối ưu ánh sáng và che khuyết điểm\n\n**Bề mặt High-Gloss (> 70 GU) giúp không gian hẹp trông rộng hơn nhưng làm lộ rõ vết xước dăm, dấu vân tay và độ gợn cốt ván. Ngược lại, bề mặt Matte (< 15 GU) che khuyết điểm nền tốt nhưng cần lớp phủ chống bám vân tay cho cánh tủ bếp.**\n\nKhi phối hợp nhiều vật liệu trong cùng một phòng (ví dụ tủ bếp dưới dùng acrylic 90 GU kết hợp tủ trên dùng laminate 10 GU), cần yêu cầu nhà thầu cung cấp mẫu đối chiếu thực tế dưới đúng hướng đèn chiếu sáng của công trình để tránh chói mắt hoặc lệch cảm nhận màu sắc.\n",
+  "dataset": {
+    "glossUnits": {
+      "superMatteMaxGu": 5,
+      "matteRangeGu": "5 - 15",
+      "satinRangeGu": "15 - 35",
+      "semiGlossRangeGu": "35 - 70",
+      "highGlossMinGu": 70,
+      "standardAngleDeg": 60
+    }
+  },
+  "sources": [
+    {
+      "title": "ISO 2813: Paints and varnishes - Determination of gloss value at 20 degrees, 60 degrees and 85 degrees",
+      "url": "https://www.iso.org/"
+    },
+    {
+      "title": "ASTM D523: Standard Test Method for Specular Gloss",
+      "url": "https://www.astm.org/"
+    }
+  ]
+}
