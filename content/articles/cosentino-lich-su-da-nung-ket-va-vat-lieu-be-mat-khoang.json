@@ -1,0 +1,28 @@
+{
+  "title": "Cosentino: Lịch sử phát triển đá nung kết và vật liệu bề mặt khoáng",
+  "slug": "cosentino-lich-su-da-nung-ket-va-vat-lieu-be-mat-khoang",
+  "section": "thuong-hieu",
+  "categories": [
+    "thuong-hieu"
+  ],
+  "description": "Khám phá lịch sử tập đoàn Cosentino (Tây Ban Nha): từ xưởng đá cẩm thạch Macael (1940s), ra mắt đá thạch anh Silestone (1990) đến đá nung kết Dekton (2013).",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Cosentino (tập đoàn vật liệu Tây Ban Nha thành lập năm 1979 tại Almería) là nhà sản xuất tiên phong định hình thị trường vật liệu bề mặt khoáng toàn cầu với hai cột mốc: đá thạch anh nhân tạo Silestone (1990) và đá nung kết Dekton (2013). Công nghệ thiêu kết hạt TSP giúp bề mặt chịu nhiệt, tia UV và không thấm nước.**\n\nNếu trước thập niên 1990, mặt bàn bếp phụ thuộc vào đá tự nhiên dễ bị [ố vàng, thấm nước và ăn mòn axit (Etching)](/giai-thich/o-vang-tham-nuoc-an-mon-axit-etching-be-mat-da/), thì **Cosentino** đã thay đổi hoàn toàn cuộc chơi bằng vật liệu khoáng kỹ thuật. Từ [đá thạch anh nhân tạo 90% cốt liệu](/chat-lieu/da-thach-anh-nhan-tao-engineered-quartz-cau-truc-90-cot-lieu/) đến [đá nung kết](/chat-lieu/da-nung-ket/) thế hệ mới, hành trình của hãng phản ánh bước tiến luyện khoáng công nghiệp hiện đại.\n\n## Từ mỏ đá cẩm thạch Macael đến đá thạch anh Silestone (1990)\n\n**Khởi nguồn từ xưởng đá cẩm thạch trắng tại Macael (Tây Ban Nha) thập niên 1940, gia đình Cosentino thành lập công ty năm 1979 và tạo bước ngoặt năm 1990 với Silestone. Vật liệu kết hợp 90% thạch anh tự nhiên với nhựa polymer và phụ gia kháng khuẩn.**\n\nSự ra đời của Silestone đã giải quyết hai nhược điểm lớn của đá marble và granite truyền thống: độ rỗng mao quản cao và tính đồng đều màu sắc khi thi công diện tích lớn. Tuy nhiên, vì vẫn chứa nhựa polymer liên kết nên đá thạch anh nhân tạo không chịu được tia UV ngoài trời và dễ cháy xém nếu đặt nồi nóng trực tiếp trên 150°C.\n\n## Đá nung kết Dekton (2013) và công nghệ thiêu kết hạt TSP\n\n**Năm 2013, Cosentino giới thiệu đá nung kết Dekton ứng dụng công nghệ thiêu kết hạt TSP. Quy trình mô phỏng quá trình biến chất địa chất chỉ trong vài giờ bằng áp suất ép 25.000 tấn và nhiệt độ nung 1.200°C, không dùng nhựa polymer.**\n\n| Thương hiệu vật liệu | Năm ra mắt | Thành phần & công nghệ | Giới hạn & ứng dụng nổi bật |\n| :--- | :--- | :--- | :--- |\n| **Silestone** | 1990 | Khoáng thạch anh + nhựa resin + công nghệ HybriQ+ | Chống bám bẩn cao, dùng cho mặt bếp & lavabo nội thất |\n| **Dekton** | 2013 | 100% khoáng vô cơ (thủy tinh, sứ, thạch anh), nung 1.200°C | Chịu lửa, tia UV, độ hút nước < 0,05%, dùng cả mặt dựng ngoài trời |\n\n## Công nghệ HybriQ+ giảm silica tinh thể và phát triển bền vững\n\n**Từ năm 2020, Cosentino triển khai công nghệ HybriQ+ cho dòng Silestone, thay thế phần lớn thạch anh truyền thống bằng khoáng tái chế và thủy tinh để đưa hàm lượng silica tinh thể xuống dưới 10–40%, góp phần bảo vệ sức khỏe thợ gia công.**\n\nSong song đó, nhà máy của **Cosentino** tại Almería vận hành theo mô hình tuần hoàn 99% nước tái sử dụng và 100% điện năng lượng tái tạo, đặt chuẩn mực mới cho ngành vật liệu bề mặt khoáng toàn cầu.\n",
+  "dataset": {
+    "cosentinoMaterials": {
+      "companyFoundedYear": 1979,
+      "silestoneLaunchYear": 1990,
+      "dektonLaunchYear": 2013,
+      "dektonPressingTons": 25000,
+      "dektonFiringTempC": 1200,
+      "dektonWaterAbsorptionPercent": "< 0.05"
+    }
+  },
+  "sources": [
+    {
+      "title": "Cosentino Group - Corporate History, Silestone HybriQ+ & Dekton TSP Technology",
+      "url": "https://www.cosentino.com/"
+    }
+  ]
+}
