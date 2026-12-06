@@ -1,0 +1,40 @@
+{
+  "title": "Tiêu chuẩn chống cháy vật liệu nội thất: EN 13501-1 và ASTM E84",
+  "slug": "tieu-chuan-chong-chay-vat-lieu-noi-that-en-13501-1-astm-e84",
+  "section": "giai-thich",
+  "categories": [
+    "giai-thich"
+  ],
+  "description": "Giải thích tiêu chuẩn chống cháy vật liệu nội thất EN 13501-1 (châu Âu: A1, A2, B-s1,d0) và ASTM E84 (Mỹ: Class A, B, C) qua chỉ số lan truyền ngọn lửa và khói.",
+  "published": "2026-12-07",
+  "modified": "2026-12-07",
+  "body": "**Tiêu chuẩn chống cháy vật liệu nội thất EN 13501-1 (châu Âu) và ASTM E84 (Mỹ) đánh giá khả năng bắt lửa, tốc độ lan truyền ngọn lửa, lượng khói sinh ra và giọt cháy rơi xuống của vật liệu hoàn thiện. Với hành lang, sảnh thoát hiểm và công trình công cộng, vật liệu thường phải đạt tối thiểu B-s1,d0 hoặc Class A.**\n\nTrong hồ sơ thẩm duyệt PCCC tại Việt Nam (QCVN 06:2022/BXD) và các dự án khách sạn, văn phòng quốc tế, **tiêu chuẩn chống cháy vật liệu nội thất** không đánh giá chung chung bằng cảm tính \"khó cháy\" mà phải dựa trên báo cáo thử nghiệm (Test Report) theo **EN 13501-1** hoặc **ASTM E84**. Hiểu đúng ký hiệu giúp kiến trúc sư chỉ định chính xác vật liệu cho từng phân khu.\n\n## Giải mã hệ thống phân cấp châu Âu EN 13501-1 (A1 đến F, s1-s3, d0-d2)\n\n**Tiêu chuẩn EN 13501-1 chia vật liệu thành 7 cấp độ phản ứng lửa từ A1 (không cháy hoàn toàn) đến F (không đạt chuẩn). Ngoài cấp chính, vật liệu còn kèm theo 2 chỉ số phụ cực kỳ quan trọng là lượng khói sinh ra (s1, s2, s3) và giọt cháy rơi xuống (d0, d1, d2).**\n\nÝ nghĩa chi tiết của bộ ký hiệu **EN 13501-1** trong hồ sơ vật liệu:\n\n- **Cấp A1 & A2 (Không cháy / Hầu như không cháy):** Gồm đá tự nhiên, kính, gạch men và [bông khoáng cách âm vách trần](/chat-lieu/bong-khoang-vach-tran-noi-that/).\n- **Cấp B (Cháy rất hạn chế, không gây cháy lan bùng phát):** Mức yêu cầu phổ biến cho vách ốp hành lang thoát hiểm, thường thấy ở dòng tấm [Compact HPL](/chat-lieu/compact-hpl/) chống cháy (FR) hoặc gỗ ép xử lý phụ gia chống cháy.\n- **Chỉ số khói (Smoke - s1, s2, s3):** `s1` là lượng khói rất ít, `s3` là khói dày đặc gây ngạt và cản trở tầm nhìn thoát nạn.\n- **Chỉ số giọt cháy (Droplets - d0, d1, d2):** `d0` nghĩa là không có giọt nhựa nóng chảy rơi xuống trong 600 giây thử nghiệm (rất quan trọng với trần nhựa hoặc [tấm polycarbonate](/chat-lieu/polycarbonate-noi-that/)).\n\n## Tiêu chuẩn Mỹ ASTM E84: Chỉ số lan truyền lửa (FSI) và tạo khói (SDI)\n\n**Tiêu chuẩn ASTM E84 (còn gọi là thử nghiệm đường hầm Steiner) đo hai chỉ số độc lập: Chỉ số lan truyền ngọn lửa (FSI – Flame Spread Index) và Chỉ số phát triển khói (SDI – Smoke Developed Index). Dựa vào FSI, vật liệu được chia thành Class A (0–25), Class B (26–75) và Class C (76–200).**\n\n| Phân hạng ASTM E84 | Chỉ số lan truyền lửa (FSI) | Chỉ số tạo khói (SDI) | Ứng dụng nội thất tương ứng |\n| :--- | :--- | :--- | :--- |\n| **Class A (hoặc Class I)** | 0 – 25 | $\\le 450$ | Lối thoát hiểm, sảnh công cộng, trần [nỉ PET tiêu âm](/chat-lieu/ni-pet-tieu-am-noi-that/) loại FR |\n| **Class B (hoặc Class II)** | 26 – 75 | $\\le 450$ | Hành lang văn phòng, phòng họp, vách ngăn nội thất |\n| **Class C (hoặc Class III)** | 76 – 200 | $\\le 450$ | Phòng ở dân dụng, đồ nội thất rời không nằm trên trục thoát nạn |\n\n## Lưu ý quy đổi và nghiệm thu vật liệu chống cháy tại công trình\n\n**Không thể quy đổi máy móc giữa EN 13501-1 và ASTM E84 vì phương pháp đốt thử nghiệm khác nhau (buồng SBI góc tường của châu Âu so với đường hầm nằm ngang của Mỹ). Khi nghiệm thu, cần kiểm tra chứng chỉ đốt thử trên đúng độ dày và cốt ván thực tế.**\n\nVí dụ, một tấm laminate đạt chuẩn B-s1,d0 khi ép trên cốt MDF chống cháy dày 12 mm sẽ không tự động giữ được cấp B-s1,d0 nếu nhà thầu dán tấm đó lên cốt ván dăm thường dày 9 mm.\n",
+  "dataset": {
+    "fireStandards": {
+      "en13501Classes": [
+        "A1",
+        "A2",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "en13501BestSmokeDroplet": "s1,d0",
+      "astmE84ClassAFsi": "0 - 25",
+      "astmE84ClassBFsi": "26 - 75",
+      "astmE84ClassCFsi": "76 - 200",
+      "astmE84MaxSdi": 450
+    }
+  },
+  "sources": [
+    {
+      "title": "EN 13501-1: Fire classification of construction products and building elements",
+      "url": "https://standards.iteh.ai/"
+    },
+    {
+      "title": "ASTM E84: Standard Test Method for Surface Burning Characteristics of Building Materials",
+      "url": "https://www.astm.org/"
+    }
+  ]
+}
