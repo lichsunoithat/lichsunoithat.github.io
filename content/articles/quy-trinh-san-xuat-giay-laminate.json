@@ -18,5 +18,11 @@
       "pressingPressureMpa": "7 - 10",
       "bStageVolatilePercent": "5 - 7"
     }
-  }
+  },
+  "sources": [
+    {
+      "label": "FMCorp (FMC) · Facebook chính thức",
+      "url": "https://www.facebook.com/fmcorp.vn"
+    }
+  ]
 }

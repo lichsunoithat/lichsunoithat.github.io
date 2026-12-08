@@ -21,5 +21,11 @@
       "optimizedWastePercentMax": 5,
       "totalHeightWithLegMm": "1950 - 2000"
     }
-  }
+  },
+  "sources": [
+    {
+      "label": "FMCorp (FMC) · Facebook chính thức",
+      "url": "https://www.facebook.com/fmcorp.vn"
+    }
+  ]
 }
