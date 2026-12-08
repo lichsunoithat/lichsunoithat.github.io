@@ -18,15 +18,5 @@
       "waterBasedReoccupyHours": "24 - 48",
       "solventBasedVentilationDays": "5 - 7"
     }
-  },
-  "sources": [
-    {
-      "title": "US EPA - Volatile Organic Compounds' Impact on Indoor Air Quality",
-      "url": "https://www.epa.gov/"
-    },
-    {
-      "title": "ISO 11890-1: Paints and varnishes - Determination of volatile organic compound (VOC) content",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }

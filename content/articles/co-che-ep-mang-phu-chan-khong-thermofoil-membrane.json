@@ -17,11 +17,5 @@
       "recommendedMdfDensityKgM3": "> 720",
       "maxContinuousHeatC": "60 - 70"
     }
-  },
-  "sources": [
-    {
-      "title": "Composite Panel Association (CPA) - Thermally Fused & Thermofoil Laminates Technical Bulletin",
-      "url": "https://www.compositepanel.org/"
-    }
-  ]
+  }
 }

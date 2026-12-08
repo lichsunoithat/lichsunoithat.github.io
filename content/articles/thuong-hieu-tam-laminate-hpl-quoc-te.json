@@ -17,15 +17,5 @@
       "flatPanelThicknessMm": "0.7 - 1.2",
       "postFormingThicknessMm": "0.5 - 0.6"
     }
-  },
-  "sources": [
-    {
-      "title": "Polytec Australia - Laminate & Decorative Surfaces",
-      "url": "https://www.polytec.com.au/"
-    },
-    {
-      "title": "EN 438: High-pressure decorative laminates (HPL)",
-      "url": "https://standards.iteh.ai/"
-    }
-  ]
+  }
 }

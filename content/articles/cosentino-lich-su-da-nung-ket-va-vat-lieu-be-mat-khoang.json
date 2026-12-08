@@ -18,11 +18,5 @@
       "dektonFiringTempC": 1200,
       "dektonWaterAbsorptionPercent": "< 0.05"
     }
-  },
-  "sources": [
-    {
-      "title": "Cosentino Group - Corporate History, Silestone HybriQ+ & Dekton TSP Technology",
-      "url": "https://www.cosentino.com/"
-    }
-  ]
+  }
 }

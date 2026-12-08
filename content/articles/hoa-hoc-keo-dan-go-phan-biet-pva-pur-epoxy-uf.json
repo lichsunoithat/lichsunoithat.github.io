@@ -21,15 +21,5 @@
         "CARB P2"
       ]
     }
-  },
-  "sources": [
-    {
-      "title": "EN 204: Classification of thermoplastic wood adhesives for non-structural applications",
-      "url": "https://standards.iteh.ai/"
-    },
-    {
-      "title": "USDA Forest Products Laboratory - Wood Handbook: Adhesives with Wood Materials",
-      "url": "https://www.fpl.fs.usda.gov/"
-    }
-  ]
+  }
 }

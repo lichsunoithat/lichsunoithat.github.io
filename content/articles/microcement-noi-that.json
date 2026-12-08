@@ -18,15 +18,5 @@
       "meshWeightGsm": "55 - 160",
       "fullCureDays": 7
     }
-  },
-  "sources": [
-    {
-      "title": "EN 13813: Screed material and floor screeds - Screed materials - Properties and requirements",
-      "url": "https://standards.iteh.ai/"
-    },
-    {
-      "title": "ISO 2813 / EN 13529: Coating systems resistance to liquids and abrasion guidelines",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }

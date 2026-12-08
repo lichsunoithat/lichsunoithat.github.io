@@ -26,15 +26,5 @@
       "astmE84ClassCFsi": "76 - 200",
       "astmE84MaxSdi": 450
     }
-  },
-  "sources": [
-    {
-      "title": "EN 13501-1: Fire classification of construction products and building elements",
-      "url": "https://standards.iteh.ai/"
-    },
-    {
-      "title": "ASTM E84: Standard Test Method for Surface Burning Characteristics of Building Materials",
-      "url": "https://www.astm.org/"
-    }
-  ]
+  }
 }

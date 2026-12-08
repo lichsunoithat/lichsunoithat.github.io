@@ -17,15 +17,5 @@
       "postmodernShift": "1970 - 1990",
       "contemporaryFocus": "Parametric Design, Bioclimatic, Net-Zero Carbon"
     }
-  },
-  "sources": [
-    {
-      "title": "RIBA (Royal Institute of British Architects) - Architecture History & Collections",
-      "url": "https://www.architecture.com/"
-    },
-    {
-      "title": "Vitruvius - De Architectura (The Ten Books on Architecture)",
-      "url": "https://www.perseus.tufts.edu/"
-    }
-  ]
+  }
 }

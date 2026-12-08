@@ -21,11 +21,5 @@
       "optimizedWastePercentMax": 5,
       "totalHeightWithLegMm": "1950 - 2000"
     }
-  },
-  "sources": [
-    {
-      "title": "EN 438-4: High-pressure decorative laminates (HPL) - Classification and specifications for compact laminates",
-      "url": "https://standards.iteh.ai/"
-    }
-  ]
+  }
 }

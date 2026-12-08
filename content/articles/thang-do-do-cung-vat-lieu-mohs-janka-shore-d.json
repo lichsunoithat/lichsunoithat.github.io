@@ -18,15 +18,5 @@
       "shoreDRange": "0 - 100",
       "polycarbonateShoreD": 80
     }
-  },
-  "sources": [
-    {
-      "title": "ASTM D1037 / D143 - Janka Hardness Test for Wood and Engineered Panels",
-      "url": "https://www.astm.org/"
-    },
-    {
-      "title": "ASTM D2240 - Standard Test Method for Rubber Property - Durometer Hardness (Shore D)",
-      "url": "https://www.astm.org/"
-    }
-  ]
+  }
 }

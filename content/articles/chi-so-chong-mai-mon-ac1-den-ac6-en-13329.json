@@ -17,15 +17,5 @@
       "ac5MinCycles": 6000,
       "ac6MinCycles": 8500
     }
-  },
-  "sources": [
-    {
-      "title": "EN 13329: Laminate floor coverings - Elements with a surface layer based on aminoplastic thermosetting resins",
-      "url": "https://standards.iteh.ai/"
-    },
-    {
-      "title": "EPLF (European Producers of Laminate Flooring) - Abrasion Class Guidelines",
-      "url": "https://www.eplf.com/"
-    }
-  ]
+  }
 }

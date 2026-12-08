@@ -21,15 +21,5 @@
       "fscCodeFormat": "FSC-CXXXXXX",
       "cocRequirement": "Every link in supply chain must hold valid CoC certificate"
     }
-  },
-  "sources": [
-    {
-      "title": "FSC (Forest Stewardship Council) - Chain of Custody Certification (FSC-STD-40-004)",
-      "url": "https://fsc.org/"
-    },
-    {
-      "title": "PEFC (Programme for the Endorsement of Forest Certification) - Chain of Custody Standard",
-      "url": "https://pefc.org/"
-    }
-  ]
+  }
 }

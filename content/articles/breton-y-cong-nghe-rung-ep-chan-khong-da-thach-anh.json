@@ -18,11 +18,5 @@
       "waterAbsorptionPercent": "< 0.05",
       "mohsHardness": 7
     }
-  },
-  "sources": [
-    {
-      "title": "Breton S.p.A. - Bretonstone Vibrocompression Technology",
-      "url": "https://www.breton.it/"
-    }
-  ]
+  }
 }

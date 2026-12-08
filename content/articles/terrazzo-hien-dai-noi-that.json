@@ -18,15 +18,5 @@
       "safeCleanerPh": 7,
       "resealingIntervalYears": "1 - 2"
     }
-  },
-  "sources": [
-    {
-      "title": "NTMA (National Terrazzo and Mosaic Association) - Terrazzo Specifications & Technical Guidelines",
-      "url": "https://ntma.com/"
-    },
-    {
-      "title": "EN 13748-1: Terrazzo tiles - Terrazzo tiles for internal use",
-      "url": "https://standards.iteh.ai/"
-    }
-  ]
+  }
 }

@@ -17,15 +17,5 @@
       "microfiberMartindaleMax": 100000,
       "conditioningIntervalMonths": 6
     }
-  },
-  "sources": [
-    {
-      "title": "ISO 12947-2: Textiles - Determination of the abrasion resistance of fabrics by the Martindale method",
-      "url": "https://www.iso.org/"
-    },
-    {
-      "title": "ISO 17235: Leather - Physical and mechanical tests - Determination of softness",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }

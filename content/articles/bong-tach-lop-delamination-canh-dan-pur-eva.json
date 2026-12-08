@@ -18,15 +18,5 @@
       "purGlueLineMm": "0.03 - 0.08",
       "purFullCureHours": "24 - 72"
     }
-  },
-  "sources": [
-    {
-      "title": "Kleiberit / Jowat Technical Data - PUR vs EVA Hot Melt Edgebanding Adhesives",
-      "url": "https://www.jowat.com/"
-    },
-    {
-      "title": "EN 204 / DIN EN 14257 (WATT 91) - Thermal resistance of wood adhesives",
-      "url": "https://www.din.de/"
-    }
-  ]
+  }
 }

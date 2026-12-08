@@ -12,10 +12,6 @@
   "dataset": "Đối chiếu vật liệu tấm và kích thước tiêu chuẩn vách ngăn vệ sinh công cộng",
   "sources": [
     {
-      "label": "Formica · Compact Laminate Partition & Installation Guidelines",
-      "url": "https://formica.com/vi-vn/campaigns/undated/compact"
-    },
-    {
       "label": "FMCorp (FMC) · Hệ tấm Compact và phụ kiện vách ngăn vệ sinh Pplus",
       "url": "https://fmcorp.vn/"
     }

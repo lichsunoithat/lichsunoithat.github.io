@@ -18,15 +18,5 @@
       "r13AngleDeg": "> 35",
       "barefootClassBAngleDeg": "18 - 23"
     }
-  },
-  "sources": [
-    {
-      "title": "DIN 51130: Testing of floor coverings - Determination of the anti-slip property - Workrooms and fields of activities with slip danger",
-      "url": "https://www.din.de/"
-    },
-    {
-      "title": "DIN 51097: Testing of floor coverings - Determination of the anti-slip property - Wet-loaded barefoot areas",
-      "url": "https://www.din.de/"
-    }
-  ]
+  }
 }

@@ -17,15 +17,5 @@
       "midCenturyPeak": "1945 - 1965",
       "contemporaryFocus": "CNC, low-VOC (E0/CARB P2), circular materials"
     }
-  },
-  "sources": [
-    {
-      "title": "Victoria and Albert Museum (V&A) - History of Furniture",
-      "url": "https://www.vam.ac.uk/"
-    },
-    {
-      "title": "Vitra Design Museum - Permanent Collection & Design History",
-      "url": "https://www.design-museum.de/"
-    }
-  ]
+  }
 }

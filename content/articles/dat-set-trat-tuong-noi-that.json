@@ -18,15 +18,5 @@
       "vaporPermeabilityMu": "5 - 10",
       "idealRoomHumidityPercent": "45 - 60"
     }
-  },
-  "sources": [
-    {
-      "title": "DIN 18947: Earth plasters - Terms and definitions, requirements, test methods",
-      "url": "https://www.din.de/"
-    },
-    {
-      "title": "Dachverband Lehm e.V. - Clay Building Materials and Plastering Guidelines",
-      "url": "https://www.dachverband-lehm.de/"
-    }
-  ]
+  }
 }

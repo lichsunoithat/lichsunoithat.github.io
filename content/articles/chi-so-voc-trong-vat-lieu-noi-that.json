@@ -18,15 +18,5 @@
       "solventBasedPaintVocGL": "300 - 600",
       "flushOutVentilationDays": "7 - 14"
     }
-  },
-  "sources": [
-    {
-      "title": "CDPH Standard Method v1.2 - Testing and Evaluation of Volatile Organic Chemical Emissions from Indoor Sources",
-      "url": "https://www.cdph.ca.gov/"
-    },
-    {
-      "title": "WHO Guidelines for Indoor Air Quality: Selected Pollutants",
-      "url": "https://www.who.int/"
-    }
-  ]
+  }
 }

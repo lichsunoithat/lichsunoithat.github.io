@@ -18,15 +18,5 @@
       "resinContentPercent": "8 - 15",
       "acclimationHours": "48 - 72"
     }
-  },
-  "sources": [
-    {
-      "title": "ISO 22157: Bamboo structures - Determination of physical and mechanical properties of bamboo culms",
-      "url": "https://www.iso.org/"
-    },
-    {
-      "title": "ASTM D1037: Standard Test Methods for Evaluating Properties of Wood-Base Fiber and Particle Panel Materials",
-      "url": "https://www.astm.org/"
-    }
-  ]
+  }
 }

@@ -17,15 +17,5 @@
       "chicagoSkyscraperYear": 1885,
       "hpcCompressiveMpa": "80 - 100"
     }
-  },
-  "sources": [
-    {
-      "title": "ICE (Institution of Civil Engineers) - Civil Engineering History & Milestones",
-      "url": "https://www.ice.org.uk/"
-    },
-    {
-      "title": "ASCE (American Society of Civil Engineers) - History & Heritage of Civil Engineering",
-      "url": "https://www.asce.org/"
-    }
-  ]
+  }
 }

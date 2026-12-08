@@ -17,15 +17,5 @@
       "modernLedUgrTarget": "< 19",
       "opticalTransmissionPercent": "> 85"
     }
-  },
-  "sources": [
-    {
-      "title": "Flos Official Archive - Heritage & Cocoon Resin Technology",
-      "url": "https://flos.com/"
-    },
-    {
-      "title": "Artemide Official - Lighting Design & Optical Materials",
-      "url": "https://www.artemide.com/"
-    }
-  ]
+  }
 }

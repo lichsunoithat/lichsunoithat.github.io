@@ -17,15 +17,5 @@
       "mohsHardness": "8 - 9",
       "safeCleanerPh": "6 - 8"
     }
-  },
-  "sources": [
-    {
-      "title": "Qualanod: Specifications for the Qualanod Quality Label for Sulfuric Acid-Based Anodizing of Aluminium",
-      "url": "https://www.qualanod.net/"
-    },
-    {
-      "title": "ISO 7599: Anodizing of aluminium and its alloys - Method for specifying decorative and protective anodic oxidation coatings",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }

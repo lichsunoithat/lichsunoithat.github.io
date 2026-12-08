@@ -17,15 +17,5 @@
       "minCoreDensityKgM3": 1350,
       "standardThicknessMm": "12 - 13"
     }
-  },
-  "sources": [
-    {
-      "title": "Polytec Australia - Compact Laminate Technical Data",
-      "url": "https://www.polytec.com.au/"
-    },
-    {
-      "title": "EN 438-4: High-pressure decorative laminates (HPL) - Compact laminates",
-      "url": "https://standards.iteh.ai/"
-    }
-  ]
+  }
 }

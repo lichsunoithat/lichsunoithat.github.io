@@ -17,11 +17,5 @@
       "outdoorMinGrade": "7 - 8",
       "uvWavelengthNm": "< 400"
     }
-  },
-  "sources": [
-    {
-      "title": "ISO 105-B02: Textiles - Tests for colour fastness - Colour fastness to artificial light: Xenon arc fading lamp test",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }

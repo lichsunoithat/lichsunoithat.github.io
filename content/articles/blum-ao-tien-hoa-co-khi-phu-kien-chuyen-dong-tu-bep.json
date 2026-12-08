@@ -18,11 +18,5 @@
       "hingeTestCycles": 200000,
       "drawerLoadCapacityKg": "30 - 70"
     }
-  },
-  "sources": [
-    {
-      "title": "Julius Blum GmbH - Corporate History & Motion Technologies",
-      "url": "https://www.blum.com/"
-    }
-  ]
+  }
 }

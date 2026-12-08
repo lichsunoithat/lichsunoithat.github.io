@@ -18,15 +18,5 @@
       "pressingPressureMpa": "7 - 10",
       "bStageVolatilePercent": "5 - 7"
     }
-  },
-  "sources": [
-    {
-      "title": "EN 438-2: High-pressure decorative laminates (HPL) - Determination of properties",
-      "url": "https://standards.iteh.ai/"
-    },
-    {
-      "title": "ICDLI (International Committee of the Decorative Laminates Industry) - HPL Production Process",
-      "url": "https://www.icdli.com/"
-    }
-  ]
+  }
 }

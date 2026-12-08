@@ -18,15 +18,5 @@
       "highGlossMinGu": 70,
       "standardAngleDeg": 60
     }
-  },
-  "sources": [
-    {
-      "title": "ISO 2813: Paints and varnishes - Determination of gloss value at 20 degrees, 60 degrees and 85 degrees",
-      "url": "https://www.iso.org/"
-    },
-    {
-      "title": "ASTM D523: Standard Test Method for Specular Gloss",
-      "url": "https://www.astm.org/"
-    }
-  ]
+  }
 }

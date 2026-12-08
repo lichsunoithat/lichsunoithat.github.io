@@ -18,15 +18,5 @@
       "minColdBendRadiusFactor": 150,
       "fireRating": "B1 (DIN 4102)"
     }
-  },
-  "sources": [
-    {
-      "title": "DIN 4102-1: Fire behaviour of building materials and building components",
-      "url": "https://www.din.de/"
-    },
-    {
-      "title": "ISO 11963: Plastics - Polycarbonate sheets - Types, dimensions and characteristics",
-      "url": "https://www.iso.org/"
-    }
-  ]
+  }
 }
