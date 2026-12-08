@@ -21,5 +21,6 @@
       "fscCodeFormat": "FSC-CXXXXXX",
       "cocRequirement": "Every link in supply chain must hold valid CoC certificate"
     }
-  }
+  },
+  "cover": "/assets/images/cac-loai-go-cong-nghiep.webp"
 }

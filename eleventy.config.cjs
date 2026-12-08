@@ -22,7 +22,18 @@ module.exports = function(config) {
     'studiolo-gubbio': [600, 480, 360], 'contemporary-luxury': [1200, 670, 480],
     'compact-hpl': [800, 400, 400], 'go-veneer': [800, 400, 400],
     'pergo': [800, 400, 400], 'polytec': [800, 400, 400],
-    'tam-cdf': [800, 400, 400], 'tam-laminate-hpl': [800, 400, 400]
+    'tam-cdf': [800, 400, 400], 'tam-laminate-hpl': [800, 400, 400],
+    'phong-cach-brutalism-trong-noi-that': [800, 600, 400],
+    'phong-cach-classic': [800, 600, 400],
+    'phong-cach-indochine': [800, 600, 400],
+    'atelier-wood-duong-gia-decor': [800, 600, 400],
+    'be-mat-phu-van-cong-nghiep': [800, 600, 400],
+    'blum-ao-tien-hoa-co-khi-phu-kien-chuyen-dong-tu-bep': [800, 600, 400],
+    'bong-khoang-vach-tran-noi-that': [800, 600, 400],
+    'bong-tach-lop-delamination-canh-dan-pur-eva': [800, 600, 400],
+    'book-match-veneer-nu-ghep-doi-xung': [800, 600, 400],
+    'breton-y-cong-nghe-rung-ep-chan-khong-da-thach-anh': [800, 600, 400],
+    'cac-loai-go-cong-nghiep': [800, 600, 400]
   };
   const escape = markdown.utils.escapeHtml;
   const imageAttributes = (url, placement) => {

@@ -17,5 +17,6 @@
       "modernLedUgrTarget": "< 19",
       "opticalTransmissionPercent": "> 85"
     }
-  }
+  },
+  "cover": "/assets/images/contemporary-luxury.webp"
 }

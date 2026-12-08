@@ -17,5 +17,6 @@
       "recommendedMdfDensityKgM3": "> 720",
       "maxContinuousHeatC": "60 - 70"
     }
-  }
+  },
+  "cover": "/assets/images/polytec.webp"
 }

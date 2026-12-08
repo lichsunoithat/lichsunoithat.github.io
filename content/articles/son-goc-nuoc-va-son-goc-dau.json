@@ -18,5 +18,6 @@
       "waterBasedReoccupyHours": "24 - 48",
       "solventBasedVentilationDays": "5 - 7"
     }
-  }
+  },
+  "cover": "/assets/images/polytec.webp"
 }
