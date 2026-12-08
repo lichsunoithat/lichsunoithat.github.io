@@ -33,7 +33,23 @@ module.exports = function(config) {
     'bong-tach-lop-delamination-canh-dan-pur-eva': [800, 600, 400],
     'book-match-veneer-nu-ghep-doi-xung': [800, 600, 400],
     'breton-y-cong-nghe-rung-ep-chan-khong-da-thach-anh': [800, 600, 400],
-    'cac-loai-go-cong-nghiep': [800, 600, 400]
+    'cac-loai-go-cong-nghiep': [800, 600, 400],
+    'cac-loai-san-go-pho-bien': [800, 600, 400],
+    'chon-plywood-mdf-hay-hdf-lam-van-nen-phu-veneer': [800, 600, 400],
+    'chung-nhan-global-greentag-level-a-la-gi': [800, 600, 400],
+    'compact-uniflex-fmcorp': [800, 600, 400],
+    'da-boc-noi-that': [800, 600, 400],
+    'da-nhan-tao-khong-chua-silica-xenolith': [800, 600, 400],
+    'da-nhan-tao': [800, 600, 400],
+    'da-nung-ket': [800, 600, 400],
+    'da-terrazzo-lich-su-tai-che-vun-da-venice': [800, 600, 400],
+    'da-thach-anh-nhan-tao-engineered-quartz-cau-truc-90-cot-lieu': [800, 600, 400],
+    'dat-set-trat-tuong-noi-that': [800, 600, 400],
+    'dau-lau-go': [800, 600, 400],
+    'dong-dong-thau-noi-that': [800, 600, 400],
+    'gach-men-gom-thu-cong': [800, 600, 400],
+    'kinh-gan-kinh-soc-noi-that': [800, 600, 400],
+    'lich-su-ra-doi-cua-tam-laminate': [800, 600, 400]
   };
   const escape = markdown.utils.escapeHtml;
   const imageAttributes = (url, placement) => {
