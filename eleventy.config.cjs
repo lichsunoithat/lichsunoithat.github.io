@@ -66,10 +66,17 @@ module.exports = function(config) {
     const words = text.split(/\s+/);
     return words.length > 25 ? words.slice(0, 25).join(' ') + '…' : text;
   });
-  config.addFilter('mostViewed', (articles) => {
+  config.addFilter('mostViewed', (articles, viewCounts = {}) => {
+    const getViews = (article) => {
+      const live = viewCounts[article.slug];
+      if (Number.isSafeInteger(live) && live > 0) return live;
+      return Number.isSafeInteger(article.views) && article.views > 0 ? article.views : 0;
+    };
     const ranked = articles
-      .filter((article) => Number.isSafeInteger(article.views) && article.views > 0)
-      .sort((a, b) => b.views - a.views);
+      .map((article) => ({ article, count: getViews(article) }))
+      .filter((item) => item.count > 0)
+      .sort((a, b) => b.count - a.count)
+      .map((item) => item.article);
     if (ranked.length >= 4) return ranked.slice(0, 4);
     const seen = new Set(ranked.map((article) => article.slug));
     const fallback = [];

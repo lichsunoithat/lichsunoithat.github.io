@@ -17,21 +17,22 @@ description: Chuyên trang giải phẫu chất liệu, lịch sử ra đời v�
 </section>
 <section class="block" aria-labelledby="popular-heading">
   <h2 id="popular-heading">Bài viết nhiều lượt xem nhất</h2>
-  {% if viewEndpoint %}
-    <p id="popular-status" role="status">Đang tải lượt xem…</p>
-    <div class="post-card-grid" data-popular data-endpoint="{{ viewEndpoint | escape }}"></div>
-    <template id="popular-candidates">
-      {% for post in articles %}
-        <div data-view-slug="{{ post.slug }}">{{ postCard(post, site.nav[post.categories[0]]) }}</div>
-      {% endfor %}
-    </template>
-    <script type="module" src="/assets/article-views.js"></script>
-  {% else %}
-  {% set popular = articles | mostViewed %}
+  {% set popular = articles | mostViewed(viewCounts) %}
   {% if popular.length %}
-  <div class="post-card-grid">{% for post in popular %}{{ postCard(post, site.nav[post.categories[0]]) }}{% endfor %}</div>
+  <div class="post-card-grid" data-popular>
+    {% for post in popular %}
+      {% set count = viewCounts[post.slug] or post.views or 0 %}
+      {% set caption = site.nav[post.categories[0]] ~ (' · ' ~ count ~ ' lượt xem' if count > 0 else '') %}
+      {{ postCard(post, caption) }}
+    {% endfor %}
+  </div>
+  <template id="popular-candidates">
+    {% for post in articles %}
+      <div data-view-slug="{{ post.slug }}" data-seed-views="{{ viewCounts[post.slug] or post.views or 0 }}">{{ postCard(post, site.nav[post.categories[0]]) }}</div>
+    {% endfor %}
+  </template>
+  <script type="module" src="/assets/article-views.js"></script>
   {% else %}<p>Chưa có số liệu lượt xem để xếp hạng.</p>{% endif %}
-  {% endif %}
 </section>
 {% for key, name in site.nav %}
   {% if key != "ve-chung-toi" %}
