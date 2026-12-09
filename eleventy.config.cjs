@@ -18,44 +18,23 @@ module.exports = function(config) {
     for (const [key, value] of Object.entries(imageAttributes(token.attrGet('src'), 'body'))) token.attrSet(key, String(value));
     return renderImage(tokens, index, options, env, renderer);
   };
+  const path = require('node:path');
   const localImages = {
     'studiolo-gubbio': [600, 480, 360], 'contemporary-luxury': [1200, 670, 480],
     'compact-hpl': [800, 400, 400], 'go-veneer': [800, 400, 400],
     'pergo': [800, 400, 400], 'polytec': [800, 400, 400],
-    'tam-cdf': [800, 400, 400], 'tam-laminate-hpl': [800, 400, 400],
-    'phong-cach-brutalism-trong-noi-that': [800, 600, 400],
-    'phong-cach-classic': [800, 600, 400],
-    'phong-cach-indochine': [800, 600, 400],
-    'atelier-wood-duong-gia-decor': [800, 600, 400],
-    'be-mat-phu-van-cong-nghiep': [800, 600, 400],
-    'blum-ao-tien-hoa-co-khi-phu-kien-chuyen-dong-tu-bep': [800, 600, 400],
-    'bong-khoang-vach-tran-noi-that': [800, 600, 400],
-    'bong-tach-lop-delamination-canh-dan-pur-eva': [800, 600, 400],
-    'book-match-veneer-nu-ghep-doi-xung': [800, 600, 400],
-    'breton-y-cong-nghe-rung-ep-chan-khong-da-thach-anh': [800, 600, 400],
-    'cac-loai-go-cong-nghiep': [800, 600, 400],
-    'cac-loai-san-go-pho-bien': [800, 600, 400],
-    'chon-plywood-mdf-hay-hdf-lam-van-nen-phu-veneer': [800, 600, 400],
-    'chung-nhan-global-greentag-level-a-la-gi': [800, 600, 400],
-    'compact-uniflex-fmcorp': [800, 600, 400],
-    'da-boc-noi-that': [800, 600, 400],
-    'da-nhan-tao-khong-chua-silica-xenolith': [800, 600, 400],
-    'da-nhan-tao': [800, 600, 400],
-    'da-nung-ket': [800, 600, 400],
-    'da-terrazzo-lich-su-tai-che-vun-da-venice': [800, 600, 400],
-    'da-thach-anh-nhan-tao-engineered-quartz-cau-truc-90-cot-lieu': [800, 600, 400],
-    'dat-set-trat-tuong-noi-that': [800, 600, 400],
-    'dau-lau-go': [800, 600, 400],
-    'dong-dong-thau-noi-that': [800, 600, 400],
-    'gach-men-gom-thu-cong': [800, 600, 400],
-    'kinh-gan-kinh-soc-noi-that': [800, 600, 400],
-    'lich-su-ra-doi-cua-tam-laminate': [800, 600, 400]
+    'tam-cdf': [800, 400, 400], 'tam-laminate-hpl': [800, 400, 400]
   };
   const escape = markdown.utils.escapeHtml;
   const imageAttributes = (url, placement) => {
     const key = /^\/assets\/images\/([a-z0-9-]+)\.webp$/.exec(url)?.[1];
-    if (!key || !Object.hasOwn(localImages, key)) return {};
-    const [width, height, small] = localImages[key];
+    if (!key) return {};
+    let dims = Object.hasOwn(localImages, key) ? localImages[key] : null;
+    if (!dims && fs.existsSync(path.join(__dirname, 'src/assets/images', `${key}-400.webp`))) {
+      dims = [800, 600, 400];
+    }
+    if (!dims) return {};
+    const [width, height, small] = dims;
     return {
       width, height,
       srcset: `/assets/images/${key}-${small}.webp ${small}w, ${url} ${width}w`,
