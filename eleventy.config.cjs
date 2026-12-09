@@ -66,10 +66,29 @@ module.exports = function(config) {
     const words = text.split(/\s+/);
     return words.length > 25 ? words.slice(0, 25).join(' ') + '…' : text;
   });
-  config.addFilter('mostViewed', (articles) => articles
-    .filter((article) => Number.isSafeInteger(article.views) && article.views > 0)
-    .sort((a, b) => b.views - a.views)
-    .slice(0, 4));
+  config.addFilter('mostViewed', (articles) => {
+    const ranked = articles
+      .filter((article) => Number.isSafeInteger(article.views) && article.views > 0)
+      .sort((a, b) => b.views - a.views);
+    if (ranked.length >= 4) return ranked.slice(0, 4);
+    const seen = new Set(ranked.map((article) => article.slug));
+    const fallback = [];
+    for (const category of ['chat-lieu', 'giai-thich', 'phong-cach', 'thuong-hieu']) {
+      const match = articles.find((article) => !seen.has(article.slug) && article.categories.includes(category));
+      if (match) {
+        seen.add(match.slug);
+        fallback.push(match);
+      }
+    }
+    for (const article of articles) {
+      if (ranked.length + fallback.length >= 4) break;
+      if (!seen.has(article.slug)) {
+        seen.add(article.slug);
+        fallback.push(article);
+      }
+    }
+    return [...ranked, ...fallback].slice(0, 4);
+  });
 
   config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/files/playfair-display-*-400-normal.woff2":"assets/fonts"});
   config.addPassthroughCopy({"node_modules/@fontsource/playfair-display/LICENSE":"assets/fonts/playfair-display-LICENSE"});
