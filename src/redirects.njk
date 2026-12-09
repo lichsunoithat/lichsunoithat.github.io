@@ -1,0 +1,22 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: redirect
+permalink: "{{ redirect.from }}index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Đang chuyển hướng…</title>
+  <link rel="canonical" href="{{ site.base }}{{ redirect.to }}">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={{ redirect.to }}">
+  <script>window.location.replace({{ redirect.to | dump | safe }});</script>
+</head>
+<body>
+  <p>Đang chuyển hướng về <a href="{{ redirect.to }}">trang chủ Lịch Sử Nội Thất</a>…</p>
+</body>
+</html>
